@@ -6,7 +6,7 @@
         <element choice="1" label="Upload Source" max_length="40" name="upload_source" type="choice">
             <choice/>
         </element>
-        <element label="Claim reference" max_length="32" name="claim_reference" reference="x_snc_insurance_0_claim" type="reference"/>
+        <element display="true" label="Claim reference" max_length="32" name="claim_reference" reference="x_snc_insurance_0_claim" type="reference"/>
         <element choice="1" label="Status" max_length="40" name="status" type="choice">
             <choice/>
         </element>
