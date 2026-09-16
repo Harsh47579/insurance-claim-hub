@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9772e1e2905303107f44f983cda03e8f" label="Claimant" max_length="40" name="x_snc_insurance_0_claimant" type="collection">
+        <element label="National ID" max_length="40" name="national_id" type="string"/>
+        <element label="Phone number" max_length="40" name="phone_number" type="string"/>
+        <element label="Email" max_length="40" name="email" type="string"/>
+        <element label="Claimant History" max_length="40" name="claimant_history" type="integer"/>
+        <element label="Address" max_length="40" name="address" type="string"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+    </element>
+</database>
