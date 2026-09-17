@@ -1,8 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="06a2a9e2905303107f44f983cda03e63" label="Policy" max_length="40" name="x_snc_insurance_0_policy" type="collection">
+        <element label="Deductible" max_length="40" name="deductible" type="currency"/>
         <element label="Effective Dates" max_length="40" name="effective_dates" type="glide_date"/>
-        <element label="Coverage Limit" max_length="20" name="coverage_limit" type="currency"/>
-        <element label="Coverage Type" max_length="40" name="coverage_type" type="string"/>
-        <element label="Policy Number" max_length="40" name="policy_number" type="string"/>
+        <element label="Policy Start Date" mandatory="true" max_length="40" name="policy_start_date" type="glide_date"/>
+        <element choice="1" label="Policy Status" mandatory="true" max_length="40" name="policy_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Expired" sequence="2" value="expired"/>
+                <element inactive_on_update="false" label="Lapsed" sequence="1" value="lapsed"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+            </choice>
+        </element>
+        <element label="Coverage Limit" mandatory="true" max_length="20" name="coverage_limit" type="currency"/>
+        <element choice="1" label="Coverage Type" mandatory="true" max_length="40" name="coverage_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Third-Party" sequence="1" value="third_party"/>
+                <element inactive_on_update="false" label="Comprehensive" sequence="0" value="comprehensive"/>
+            </choice>
+        </element>
+        <element label="Policyholder" mandatory="true" max_length="32" name="policyholder" reference="x_snc_insurance_0_claimant" type="reference"/>
+        <element label="Policy End  Date" mandatory="true" max_length="40" name="policy_end_date" type="glide_date"/>
+        <element label="Policy Number" mandatory="true" max_length="40" name="policy_number" type="string"/>
+        <index name="index">
+            <element name="policyholder"/>
+        </index>
     </element>
 </database>

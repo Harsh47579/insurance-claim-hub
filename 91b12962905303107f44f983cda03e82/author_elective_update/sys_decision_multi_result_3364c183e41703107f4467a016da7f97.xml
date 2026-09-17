@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result">
+    <sys_decision_multi_result action="DELETE">
+        <decision_table display_value="Claim Document Checklist Rules delta">1ec3cd03e41703107f4467a016da7f9c</decision_table>
+        <label>Required Documents: RC, Driving License, Police Report, Repair Estimate, Vehicle Photos</label>
+        <result_elements/>
+        <sys_class_name>sys_decision_multi_result</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:17:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>3364c183e41703107f4467a016da7f97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Required Documents: RC, Driving License, Police Report, Repair Estimate, Vehicle Photos</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_decision_multi_result_3364c183e41703107f4467a016da7f97</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:17:08</sys_updated_on>
+    </sys_decision_multi_result>
+    <sys_variable_value action="DELETE" query="document_key=3364c183e41703107f4467a016da7f97"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_decision_multi_result</document>
+        <document_key>3364c183e41703107f4467a016da7f97</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:17:08</sys_created_on>
+        <sys_id>f764c183e41703107f4467a016da7f98</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:17:08</sys_updated_on>
+        <value>RC, Driving License, Police Report, Repa</value>
+        <variable display_value="Required Documents">3ec38143e41703107f4467a016da7f2a</variable>
+    </sys_variable_value>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</application>
+        <file_path/>
+        <instance_id>35d18dc7c38fcf94a03197af05013126</instance_id>
+        <instance_name>ltm-hck-2876-0020</instance_name>
+        <name>sys_decision_multi_result_3364c183e41703107f4467a016da7f97</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result"><sys_decision_multi_result action="INSERT_OR_UPDATE"><decision_table display_value="Claim Document Checklist Rules delta">1ec3cd03e41703107f4467a016da7f9c</decision_table><label>Required Documents: RC, Driving License, Police Report, Repair Estimate, Vehicle Photos</label><result_elements/><sys_class_name>sys_decision_multi_result</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-17 15:17:08</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3364c183e41703107f4467a016da7f97</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Required Documents: RC, Driving License, Police Report, Repair Estimate, Vehicle Photos</sys_name><sys_overrides/><sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package><sys_policy/><sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope><sys_update_name>sys_decision_multi_result_3364c183e41703107f4467a016da7f97</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-17 15:17:08</sys_updated_on></sys_decision_multi_result><sys_variable_value action="delete_multiple" query="document_key=3364c183e41703107f4467a016da7f97"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_decision_multi_result</document><document_key>3364c183e41703107f4467a016da7f97</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-17 15:17:08</sys_created_on><sys_id>f764c183e41703107f4467a016da7f98</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-17 15:17:08</sys_updated_on><value>RC, Driving License, Police Report, Repa</value><variable display_value="Required Documents">3ec38143e41703107f4467a016da7f2a</variable></sys_variable_value></record_update>]]></payload>
+        <payload_hash>-563794400</payload_hash>
+        <record_name>Required Documents: RC, Driving License, Police Report, Repair Estimate, Vehicle Photos</record_name>
+        <reverted_from/>
+        <source>35f2b5e290d303107f44f983cda03e4e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:17:08</sys_created_on>
+        <sys_id>7f64c183e41703107f4467a016da7f9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0aff166930000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:17:08</sys_updated_on>
+        <type>Decision Table Multiple Result</type>
+        <update_guid>7f64c183be170310baf8bdb4b434709a</update_guid>
+        <update_guid_history>7f64c183be170310baf8bdb4b434709a:-563794400</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:17:20</sys_created_on>
+        <sys_db_object display_value="" name="sys_decision_multi_result">sys_decision_multi_result</sys_db_object>
+        <sys_id>9f5ca843212f49e69c275b46e13621c4</sys_id>
+        <sys_metadata>3364c183e41703107f4467a016da7f97</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Required Documents: RC, Driving License, Police Report, Repair Estimate, Vehicle Photos</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_scope_delete display_value="">67a7396272c44b2e993ac450b69916a4</sys_scope_delete>
+        <sys_update_name>sys_decision_multi_result_3364c183e41703107f4467a016da7f97</sys_update_name>
+        <sys_update_version display_value="sys_decision_multi_result_3364c183e41703107f4467a016da7f97">7f64c183e41703107f4467a016da7f9b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:17:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,16 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="99f121a2905303107f44f983cda03ef7" label="Claim" max_length="40" name="x_snc_insurance_0_claim" type="collection">
+        <element label="Fraud Explanation" max_length="1000" name="fraud_explanation" type="string"/>
+        <element label="Deductible" max_length="40" name="deductible" type="currency"/>
+        <element label="Settlement Rationale" max_length="1000" name="settlement_rationale" type="string"/>
+        <element label="Estimated Loss" mandatory="true" max_length="40" name="estimated_loss" type="currency"/>
+        <element choice="1" label="Stage" max_length="40" name="stage" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Under Review" sequence="1" value="under_review"/>
+                <element inactive_on_update="false" label="In Assessment" sequence="3" value="in_assessment"/>
+                <element inactive_on_update="false" label="Settled" sequence="5" value="settled"/>
+                <element inactive_on_update="false" label="Submitted" sequence="0" value="submitted"/>
+                <element inactive_on_update="false" label="On Hold" sequence="2" value="on_hold"/>
+                <element inactive_on_update="false" label="Pending Approval" sequence="4" value="pending_approval"/>
+                <element inactive_on_update="false" label="Closed" sequence="6" value="closed"/>
+            </choice>
+        </element>
+        <element choice="1" label="Fraud Risk" max_length="40" name="fraud_risk" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+            </choice>
+        </element>
         <element choice="1" label="Status" max_length="40" name="status" type="choice">
             <choice/>
         </element>
+        <element label="Settlement Min" max_length="40" name="settlement_min" type="currency"/>
         <element label="Policy Number" max_length="32" name="policy_number" reference="x_snc_insurance_0_policy" type="reference"/>
+        <element label="Completeness" max_length="40" name="completeness" type="integer"/>
+        <element label="Required Documents" max_length="4000" name="required_documents" type="string"/>
+        <element default="Today" label="Reported Date" mandatory="true" max_length="255" name="reported_date" type="glide_date"/>
+        <element label="Settlement Max" max_length="40" name="settlement_max" type="currency"/>
         <element label="Claim Number" max_length="40" name="claim_number" type="string"/>
         <element label="Fraud Risk Score" max_length="40" name="fraud_risk_score" type="integer"/>
+        <element label="Payment Transaction ID" max_length="40" name="payment_transaction_id" type="string"/>
+        <element choice="1" label="Surveyor Requirement" max_length="40" name="surveyor_requirement" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Remote_Review" sequence="1" value="remote_review"/>
+                <element inactive_on_update="false" label="Field_Survey" sequence="2" value="field_survey"/>
+                <element inactive_on_update="false" label="None" sequence="0" value="none"/>
+            </choice>
+        </element>
+        <element label="Assignment Group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element label="Missing Information" max_length="500" name="missing_information" type="string"/>
+        <element label="Recommended" max_length="40" name="recommended" type="string"/>
+        <element choice="1" label="Approval Status" max_length="40" name="approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+                <element inactive_on_update="false" label="Rejected" sequence="3" value="rejected"/>
+                <element inactive_on_update="false" label="Approved" sequence="2" value="approved"/>
+                <element inactive_on_update="false" label="More Info Requested" sequence="4" value="more_info_requested"/>
+                <element inactive_on_update="false" label="Not Submitted" sequence="0" value="not_submitted"/>
+            </choice>
+        </element>
+        <element choice="1" label="Checkpoint" max_length="40" name="checkpoint" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Approval" sequence="6" value="approval"/>
+                <element inactive_on_update="false" label="Closed" sequence="8" value="closed"/>
+                <element inactive_on_update="false" label="Intake" sequence="0" value="intake"/>
+                <element inactive_on_update="false" label="Fraud_Review" sequence="2" value="fraud_review"/>
+                <element inactive_on_update="false" label="Adjuster_Review" sequence="4" value="adjuster_review"/>
+                <element inactive_on_update="false" label="Payment" sequence="7" value="payment"/>
+                <element inactive_on_update="false" label="Doc_Verification" sequence="1" value="doc_verification"/>
+                <element inactive_on_update="false" label="Survey" sequence="3" value="survey"/>
+                <element inactive_on_update="false" label="Settlement" sequence="5" value="settlement"/>
+            </choice>
+        </element>
         <element label="Incident Date" max_length="40" name="incident_date" type="glide_date_time"/>
+        <element choice="1" label="Payment Status" max_length="40" name="payment_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Paid" sequence="2" value="paid"/>
+                <element inactive_on_update="false" label="Fail" sequence="3" value="fail"/>
+                <element inactive_on_update="false" label="Processing" sequence="1" value="processing"/>
+                <element inactive_on_update="false" label="Not Initiated" sequence="0" value="not_initiated"/>
+            </choice>
+        </element>
         <element label="Claim Amount" max_length="20" name="claim_amount" type="currency"/>
+        <element label="Description" max_length="4000" name="description" type="string"/>
         <element label="Assigned Adjuster" max_length="32" name="assigned_adjuster" reference="sys_user" type="reference"/>
         <element choice="1" label="Claim Type" max_length="40" name="claim_type" type="choice">
-            <choice/>
+            <choice>
+                <element inactive_on_update="false" label="Motor" sequence="0" value="motor"/>
+                <element inactive_on_update="false" label="Health" sequence="1" value="health"/>
+            </choice>
         </element>
         <element label="Claimant" max_length="32" name="claimant" reference="x_snc_insurance_0_claimant" type="reference"/>
         <index name="index">
@@ -21,6 +93,9 @@
         </index>
         <index name="index3">
             <element name="claimant"/>
+        </index>
+        <index name="index4">
+            <element name="assignment_group"/>
         </index>
     </element>
 </database>
