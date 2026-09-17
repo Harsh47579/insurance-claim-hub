@@ -31,6 +31,13 @@
         <element label="Required Documents" max_length="4000" name="required_documents" type="string"/>
         <element default="Today" label="Reported Date" mandatory="true" max_length="255" name="reported_date" type="glide_date"/>
         <element label="Settlement Max" max_length="40" name="settlement_max" type="currency"/>
+        <element choice="1" label="Status" max_length="40" name="statu0" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+                <element inactive_on_update="false" label="On Hold" sequence="1" value="on_hold"/>
+                <element inactive_on_update="false" label="Closed" sequence="2" value="closed"/>
+            </choice>
+        </element>
         <element label="Claim Number" max_length="40" name="claim_number" type="string"/>
         <element label="Fraud Risk Score" max_length="40" name="fraud_risk_score" type="integer"/>
         <element label="Payment Transaction ID" max_length="40" name="payment_transaction_id" type="string"/>
