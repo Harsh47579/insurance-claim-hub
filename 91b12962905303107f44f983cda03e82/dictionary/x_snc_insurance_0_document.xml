@@ -1,17 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c2732566905303107f44f983cda03e7a" label="Document" max_length="40" name="x_snc_insurance_0_document" type="collection">
-        <element choice="1" label="Doc Type" max_length="40" name="doc_type" type="choice">
-            <choice/>
-        </element>
-        <element choice="1" label="Upload Source" max_length="40" name="upload_source" type="choice">
-            <choice/>
+        <element label="Verification Notes" max_length="500" name="verification_notes" type="string"/>
+        <element label="Upload By" max_length="32" name="upload_by" reference="sys_user" type="reference"/>
+        <element label="Uploaded Date" max_length="40" name="uploaded_date" type="glide_date_time"/>
+        <element choice="1" label="Document Type" max_length="40" name="doc_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Repair Estimate" sequence="3" value="repair_estimate"/>
+                <element inactive_on_update="false" label="Police Report" sequence="2" value="police_report"/>
+                <element inactive_on_update="false" label="Driving License" sequence="1" value="driving_license"/>
+                <element inactive_on_update="false" label="Vehicle Photos" sequence="4" value="vehicle_photos"/>
+                <element inactive_on_update="false" label="RC" sequence="0" value="rc"/>
+            </choice>
         </element>
         <element display="true" label="Claim reference" max_length="32" name="claim_reference" reference="x_snc_insurance_0_claim" type="reference"/>
         <element choice="1" label="Status" max_length="40" name="status" type="choice">
-            <choice/>
+            <choice>
+                <element inactive_on_update="false" label="Missing" sequence="5" value="missing"/>
+                <element inactive_on_update="false" label="Required" sequence="0" value="required"/>
+                <element inactive_on_update="false" label="Verified" sequence="3" value="verified"/>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+                <element inactive_on_update="false" label="Received" sequence="2" value="received"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+            </choice>
         </element>
         <index name="index">
             <element name="claim_reference"/>
+        </index>
+        <index name="index2">
+            <element name="upload_by"/>
         </index>
     </element>
 </database>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result">
+    <sys_decision_multi_result action="INSERT_OR_UPDATE">
+        <decision_table display_value="Claim Document Checklist Rules">6cd71366901343107f44f983cda03e50</decision_table>
+        <label>Required Documents: RC, Driving License, Police Report, Repa</label>
+        <result_elements/>
+        <sys_class_name>sys_decision_multi_result</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:17:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>62740583e41703107f4467a016da7f95</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Required Documents: RC, Driving License, Police Report, Repa</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_decision_multi_result_62740583e41703107f4467a016da7f95</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:17:19</sys_updated_on>
+    </sys_decision_multi_result>
+    <sys_variable_value action="delete_multiple" query="document_key=62740583e41703107f4467a016da7f95"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_decision_multi_result</document>
+        <document_key>62740583e41703107f4467a016da7f95</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:17:19</sys_created_on>
+        <sys_id>6e740583e41703107f4467a016da7f95</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:17:19</sys_updated_on>
+        <value>RC, Driving License, Police Report, Repa</value>
+        <variable display_value="Required Documents">3174ab22909343107f44f983cda03edf</variable>
+    </sys_variable_value>
+</record_update>

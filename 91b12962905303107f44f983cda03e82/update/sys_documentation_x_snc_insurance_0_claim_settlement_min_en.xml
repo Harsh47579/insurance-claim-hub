@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="settlement_min" label="Settlement Min" language="en" table="x_snc_insurance_0_claim">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>settlement_min</element>
+            <help/>
+            <hint/>
+            <label>Settlement Min</label>
+            <language>en</language>
+            <name>x_snc_insurance_0_claim</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-09-17 14:48:33</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Settlement Min</sys_name>
+            <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_insurance_0_claim_settlement_min_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-09-17 14:48:38</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

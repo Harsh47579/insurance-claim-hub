@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_decision_table_decision_condition">
+    <sn_decision_table_decision_condition action="DELETE">
+        <decision_input display_value="Claim Type">aac3cd03e41703107f4467a016da7fa3</decision_input>
+        <decision_table display_value="Claim Document Checklist Rules delta">1ec3cd03e41703107f4467a016da7f9c</decision_table>
+        <default_operator>=</default_operator>
+        <description/>
+        <field/>
+        <field_label/>
+        <field_parent_table/>
+        <label>Claim Type</label>
+        <order>100</order>
+        <parent display_value="">65a42762909343107f44f983cda03e9d</parent>
+        <reference/>
+        <sys_class_name>sn_decision_table_decision_condition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:14:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>83c38143e41703107f4467a016da7f84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sn_decision_table_decision_condition_83c38143e41703107f4467a016da7f84</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:14:21</sys_updated_on>
+        <type display_value="Choice">5217a7c1bf3320001875647fcf0739b7</type>
+    </sn_decision_table_decision_condition>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</application>
+        <file_path/>
+        <instance_id>35d18dc7c38fcf94a03197af05013126</instance_id>
+        <instance_name>ltm-hck-2876-0020</instance_name>
+        <name>sn_decision_table_decision_condition_83c38143e41703107f4467a016da7f84</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_decision_table_decision_condition"><sn_decision_table_decision_condition action="INSERT_OR_UPDATE"><decision_input display_value="Claim Type">aac3cd03e41703107f4467a016da7fa3</decision_input><decision_table display_value="Claim Document Checklist Rules delta">1ec3cd03e41703107f4467a016da7f9c</decision_table><default_operator>=</default_operator><description/><field/><field_label/><field_parent_table/><label>Claim Type</label><order>100</order><parent display_value="">65a42762909343107f44f983cda03e9d</parent><reference/><sys_class_name>sn_decision_table_decision_condition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-17 15:14:21</sys_created_on><sys_domain>global</sys_domain><sys_id>83c38143e41703107f4467a016da7f84</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package><sys_policy/><sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope><sys_update_name>sn_decision_table_decision_condition_83c38143e41703107f4467a016da7f84</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-17 15:14:21</sys_updated_on><type display_value="Choice">5217a7c1bf3320001875647fcf0739b7</type></sn_decision_table_decision_condition></record_update>]]></payload>
+        <payload_hash>-436724563</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>35f2b5e290d303107f44f983cda03e4e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:14:21</sys_created_on>
+        <sys_id>c7c38143e41703107f4467a016da7f87</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0afeed9580000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:14:21</sys_updated_on>
+        <type>Decision Condition</type>
+        <update_guid>8bc381432a170310e41efd66312dff86</update_guid>
+        <update_guid_history>8bc381432a170310e41efd66312dff86:-436724563</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">72748583e41703107f4467a016da7fba</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:17:20</sys_created_on>
+        <sys_db_object display_value="" name="sn_decision_table_decision_condition">sn_decision_table_decision_condition</sys_db_object>
+        <sys_id>0208126af2a04bd48053283389dad944</sys_id>
+        <sys_metadata>83c38143e41703107f4467a016da7f84</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_scope_delete display_value="">67a7396272c44b2e993ac450b69916a4</sys_scope_delete>
+        <sys_update_name>sn_decision_table_decision_condition_83c38143e41703107f4467a016da7f84</sys_update_name>
+        <sys_update_version display_value="sn_decision_table_decision_condition_83c38143e41703107f4467a016da7f84">c7c38143e41703107f4467a016da7f87</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:17:20</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

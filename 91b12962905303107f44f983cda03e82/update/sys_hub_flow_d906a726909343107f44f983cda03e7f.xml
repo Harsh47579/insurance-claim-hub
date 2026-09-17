@@ -1,0 +1,997 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=2429000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>process_claim_submissions</internal_name>
+        <label_cache>[{"name":"Created_1.current.claim_type","label":"Trigger - Record Created➛Claim Record➛Claim Type","reference":"","reference_display":"Claim Type","type":"choice","base_type":"choice","parent_table_name":"x_snc_insurance_0_claim","column_name":"claim_type","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"label":"Motor","sequence":0.0,"used":false,"reference":false,"image":"","rawLabel":"Motor","selected":false,"missing":false,"value":"motor","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Motor"}}},{"label":"Health","sequence":1.0,"used":false,"reference":false,"image":"","rawLabel":"Health","selected":false,"missing":false,"value":"health","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Health"}}}],"usedInstances":{"df5835fc-339b-455c-91af-273c3511974d":["u_claim_type"],"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b":["u_claim_type"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Claim Record","reference":"x_snc_insurance_0_claim","reference_display":"Claim","type":"reference","base_type":"reference","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["record"],"a544a3a2-0366-4bb1-86e2-7a5cdbcd6b6a":["claim_reference"],"e1b96749-d916-402c-9c6b-d101c7ab7052":["values"],"d3a25391-9328-4f49-a390-f58151b08d39":["values"],"6a96f55c-23e1-4504-b1b1-6370d986d645":["values"],"e5463148-5287-4c75-8c82-f318fcb5615d":["values"],"21aeb330-b24e-4cd3-bd60-115fe5fda413":["record"]},"attributes":{}},{"name":"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b.answer","label":"1 - Make a decision➛sys_decision_multi_result Record","reference":"sys_decision_multi_result","reference_display":"sys_decision_multi_result Record","type":"reference","base_type":"reference","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["required_documents"]},"attributes":{"decision_table":"6cd71366901343107f44f983cda03e50"}},{"name":"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b.table_name","label":"1 - Make a decision➛sys_decision_multi_result Table","reference":"sys_decision_multi_result","reference_display":"sys_decision_multi_result Table","type":"table_name","base_type":"table_name","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["required_documents"]},"attributes":{}},{"name":"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b.answer.result_elements.u_required_documents","label":"1 - Make a decision➛sys_decision_multi_result Record➛Result elements➛Required Documents","reference":"","reference_display":"Required Documents","type":"string","base_type":"string","parent_table_name":"var__m_sys_decision_multi_result_element_6cd71366901343107f44f983cda03e50","column_name":"u_required_documents","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["required_documents"]}}]</label_cache>
+        <master_snapshot>837d27a290d343107f44f983cda03eca</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Process Claim Submissions</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>ba4f2f6690d343107f44f983cda03e2f</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 13:46:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d906a726909343107f44f983cda03e7f</sys_id>
+        <sys_mod_count>47</sys_mod_count>
+        <sys_name>Process Claim Submissions</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_hub_flow_d906a726909343107f44f983cda03e7f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:47:15</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>9d5b0103e45703107f4467a016da7f34</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=d906a726909343107f44f983cda03e7f"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d906a726909343107f44f983cda03e7f"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_insurance_0_claim">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:26:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ba4f2f6690d343107f44f983cda03e2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:39</sys_updated_on>
+        <table>x_snc_insurance_0_claim</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_on_extended":"false","run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any"}</data>
+        <identifier>d906a726909343107f44f983cda03e7f</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:26:39</sys_created_on>
+        <sys_id>b64f2f6690d343107f44f983cda03e30</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:50:10</sys_updated_on>
+        <trigger display_value="">ba4f2f6690d343107f44f983cda03e2f</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=d906a726909343107f44f983cda03e7f^sys_idNOT INb64f2f6690d343107f44f983cda03e30"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d906a726909343107f44f983cda03e7f"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d906a726909343107f44f983cda03e7f^sys_idNOT IN1906a726909343107f44f983cda03e82"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d906a726909343107f44f983cda03e7f</id>
+        <name>Process Claim Submissions</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 13:46:08</sys_created_on>
+        <sys_id>1906a726909343107f44f983cda03e82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 13:46:08</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=1906a726909343107f44f983cda03e82"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d906a726909343107f44f983cda03e7f^sys_idNOT IN15166b26909343107f44f983cda03e60,dd166b26909343107f44f983cda03e7d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</model>
+        <model_id>d906a726909343107f44f983cda03e7f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d906a726909343107f44f983cda03e7f</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 13:46:24</sys_created_on>
+        <sys_id>15166b26909343107f44f983cda03e60</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=15166b26909343107f44f983cda03e60"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</model>
+        <model_id>d906a726909343107f44f983cda03e7f</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d906a726909343107f44f983cda03e7f</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 13:46:25</sys_created_on>
+        <sys_id>dd166b26909343107f44f983cda03e7d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=dd166b26909343107f44f983cda03e7d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d906a726909343107f44f983cda03e7f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d906a726909343107f44f983cda03e7f"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d906a726909343107f44f983cda03e7f^sys_idNOT IN0516e726909343107f44f983cda03e1b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 13:46:23</sys_created_on>
+        <sys_id>0516e726909343107f44f983cda03e1b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:44</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygeU0rdZ2tFWmp1qKbP7UHUjx7HBWmMziZOWGfW/73U+IOSDQgmz9KmKbexzj88997oPP0yOfMLNK3OKfE7MnsmEIqFAfLpaEhhWetgTaKHnFkgESMlwZV6pMCY9k4ZyMSWLJUcKFlPEIxiUYUBC88rumQniMblfRbcB7AS/T7fJ9zTzafh+9iKBPSaiOEQCE8/yMEdsASsCFsHeq7/yheN8GM8ZD0IizKuHx565RCHsq/SZPypTTB+MKUYjh1jYtV3HsSznsm/7F65vO4GLiGXBhlUSKkBVAxebKMmzIiIgwZqAGk0hQcGd4Kv1ijmwnFGyQM8R+w67X1p6HSWAHZNsbv3p5Txkw3guGSZ3S8WkyEYynNmk5PFCfMnwawYJRTFXBYMwEkewH1lqyBpEjojez+XTpDjwExNpdPkklxjx9RdSKmR+rEikCaeMA/Vexk0k4zBFP7kZ302uvb8/Tse/30y8yc39dHI7nt5cmy9pXN63WO+YIcyxeFk4L+tr/8QI1xcYrSIPbrJnRjhkS/URK5YUcnvpbSQ8liJgKSs1GeNiKtqWcRH9Lh1bVquScenEQs3/3PxZV242eJhuLy4QCghq0a1PS7otR94ATTWQUI5ul4LzkX0k3Les/0nEuRu9VcNPSKjIU9JDQeCVWIKUh411iDIg/HpzHoyz2Qxkz8QyVtGros5ie3lVwWEs4Afe+j7qOk5pW/P3mUWA5gGy8J58izPSP4Al0YKqHD/9nB8wiYUhhYHjEDhSBlyzURxmpCC1NOjtAs1yomFjTrAqaYN+jcpff7AoYmJWCqYNS7qgDoavyogKyz0Gw2OXKV6/kqQSTyXVD85z26bUJ9SxhjrLbcv1qW0NrQGigWtZ2CnleR1MK0pVEcxJ8v2wbI9SqfI9br9KcQ7eKufKXlJOtvOgIEFLJDeVcTfQ7I6gORpaxRzdg9xxLcts+HpbnbtC67gzQEGi27mgiHGfyr+HP1Iun8B3j/dGKkMyC2Usgqop6SMMBn+3VpzGFX2E/92NYrPC+CW/1F/PzSE3l1LIGolVB97oUtsfkT6xwBJdcEN/MBr5GDmUDi+GxLEr3riB0YjtXXjiK9eeNOmmzR8bhZw06f8AZzwCYM0lDwZ4vD/mwmx0x2zuffjg05wID6CGHtdOV7PDGWcBKea6zfba0ckmv4/NeHo5wgN7OMRDePFAxtM+8ZHddwZoNLxwLweVjK9B2QVTNTDzU95B+gWrgbS4wdds6rwe9qeUbUSU0uXo6Bqe/hxl55XKp74hI/UXGRqaXeN2s9C4J1AM04fxqWq6VPNaNQckv8H4FhLdGX6R4kMDuhM+xAS8FPYhrgXZufUeFUUl25dw9OuM9C8HI+o2+xEdNfnRBkw7zLPvRfaUQtIqqqamZN/ETBrzu7WLeENuVWRSbi929D9dkWJ3TopzOlLco3uuIhdbn6RvAfuO6l3ahHRW9KQgnqSNts2okf9rkgSGvzLUnAC3HLpsONnQME5YV7LuuVb1YNjIm5+TFTR9J1VSrqUBE0b4U2g5TVWr6KbbtzUJhmgwcFs67VH1bd0E6BW8Z1/jDpZI0qS4nYXusH2rezaWulJCbStizyLWadTNley4qBtr2WtRH1+ldv1noAHFmdafx/8AhaVCiNUfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d906a726909343107f44f983cda03e7f^sys_idNOT IN5c164547e41703107f4467a016da7ff5,45d7c90be41703107f4467a016da7f29,4028054be41703107f4467a016da7f80,8558c94be41703107f4467a016da7fe0,00888d4be41703107f4467a016da7fab,53598dcbe41703107f4467a016da7f05"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>0449d553-c88e-4f61-9fca-1d0670f671b2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:24:16</sys_created_on>
+        <sys_id>5c164547e41703107f4467a016da7ff5</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:44:41</sys_updated_on>
+        <ui_id>a544a3a2-0366-4bb1-86e2-7a5cdbcd6b6a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUyW7bMBD9lYBnQZCs1Eh0Kxr41gRoi1zShBiRI5sARSlcHLuG/71DiXbStAaCokVR3WbhvPdm0d2OKclqNi+xeHdZzkVVVtWsKGYX52Uzr5pyJitAPGcZM9AhZXpoNPLRyNgadIjODXdGcGVcsGAE8oLLXoQOjackqdygYXubcq+eI2KltLRoWH13n7EBLFX1aFm9exXy2wG5hgY1FfgSGZxdTwzeyv6HxyfURJTXvt7KSKjIGG48GomE14J2mLEOjATf2y2rvQ3ksAjyxujtMWOlSGbNWMzdOPWNql8UMa9FkiZwih1Nnjo1ucWqVwJvBq96M3lGYinY69CZ60lE7DG2ELQ/9Jg8wVE9HCLlSCIxaj+v+qdPB8CFMqO6FNS9AH20wHurmuDRxXmgxjg03sEwKLPkg+3XanxMXLp8qcnIW90/EahTS5ODiMRz6hDkC/Jfje5bsCqq+Ehl6PF+VM8fQ8SddCTGfBJNCU5YNfj3VG6Nidw+O6ytxOLy5ODL5nnQ46a6FysrNKiOH3v/NRRFJXe7DzREj5KXuQiWIn6/f6Bd5nE3phwrHpwHH1wy8TEoS2vx06L/BYTfPBjsiJfHs4lZ9ubeHQosFGrpftHMw8UkAL5OAOlqyj91NeW8GL9/czsTz//sdF78xU4c0f13LSTaif0FAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5c164547e41703107f4467a016da7ff5"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>0449d553-c88e-4f61-9fca-1d0670f671b2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:31:57</sys_created_on>
+        <sys_id>45d7c90be41703107f4467a016da7f29</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:44:41</sys_updated_on>
+        <ui_id>e1b96749-d916-402c-9c6b-d101c7ab7052</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUyW7bMBD9lYBnQZCs1Eh8Kxr41gRoi1zShBiRI5sARSlcFLuG/71DUXbStAaCokVR3WbhvPdm0d2OKckWbF5i8e6ynIuqrKpZUcwuzst6XtXlTFaAeM4yZqBFyvRQa+SjkbEBdIjODXdGcGVcsGAE8oLLToQWjackqVyvYXs75V49R8RaaWnRsMXdfcZ6sFTVo2WL3auQ3/bINdSoqcCXyODsOjF4K/sfHp9QE1Fe+zorI6EiY7jxaCQSXgPaYcZaMBJ8Z7ds4W0gh0WQN0ZvjxlrRTIXjMXcjVPfqPpFEfMaJGkCU+xo8qlTyS3WnRJ403vVmeQZiU3BTofWXCcRscfYQND+0GPyBEf1sI+UI4mJUfN53T19OgAulRnVTUHdCdBHC7y3qg4eXZwHaoxD4y30vTIr3ttuUONj4tLmK01G3ujuiUCdWpkcRCSeU4cgX5L/anTfglVRxUcqQ4/3o3r+GCJu0jEx5kk0JThhVe/fU7kBJ3L77LC2EovLk4Mv6+dBj5vqXqys0KBafuz911AUldztPtAQPUpe5iJYivj9/oF2mcfdSDnSqiF2QNN0jMMH58EHl2IWH4OytCM/bf3fhvvNU8KWSHo8SzSzN3f1UGCpUEv3izYfbmkC4MMEMN1T+afuqZwX4/dvrirx/M+O6sX/7cR53X8HecjsiBcGAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=45d7c90be41703107f4467a016da7f29"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>0449d553-c88e-4f61-9fca-1d0670f671b2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:33:15</sys_created_on>
+        <sys_id>4028054be41703107f4467a016da7f80</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:44:41</sys_updated_on>
+        <ui_id>d3a25391-9328-4f49-a390-f58151b08d39</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUW2vbMBT+K0XPxthxF1q/jZW8rYVt9KVrhSwdJwJZUnVJk4X89x1ZTtp1C5SxMea3c9H5vu9cfLcjUpCWzGuo3l3Wc97UTTOrqtnFed3Nm66eiYYBnJOCaDYAZgbWKaCjUZA1UzE5N9RrTqX20THNgVZUGB4H0AGThPRWse3tlHv1HOErqYQDTdq7+4JY5rBqAEfa3atQ2FqginWgsMCXxODsOjN4K/sfHp9Qk1Be+4wTiVBVENgE0AIQr2fKQ0EGpgULxm1JG1xEhwMmbrTaHjNWEmW2hKTcjZffsPpFlfJ6QGkccuxo0qlT2c1XRnK4sUEanT0jsSloVBz0dRaRegw9iyoceoye6LEe2EQ5kZgY9Z9X5unTAXAh9ahuCirDmTpaLAQnuxjAp3mAgjQ0OjBrpV5S68xajo+Ry1AuFRplr8wTgnq51CXjiXiJHWLlAv1Xo/uWOZlUfMQy+Hg/qqePMeFmHRNjmkVjgudO2vAey61hIrcvDmsroLo8Ofi6ex70uKn+xcpyxeRAj73/GquqEbvdBxxiAEHrkkeHkbDfP+Au07QbOccahXPBl9a48OADC9HniIPHKB1uyE87/3fBfvOMYECKAc4yyeLNHT0UWEhQwv+ixYc7mgDoegKYbqn+U7dUz6vx+zcXlXn+Zwf14t924rTuvwOgj6KZEwYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4028054be41703107f4467a016da7f80"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>0449d553-c88e-4f61-9fca-1d0670f671b2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:34:08</sys_created_on>
+        <sys_id>8558c94be41703107f4467a016da7fe0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:44:41</sys_updated_on>
+        <ui_id>6a96f55c-23e1-4504-b1b1-6370d986d645</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUTW/bMAz9K4XOhmHHXdDmNqzIbS2wDb10rUBLdCJAll19pMmC/PdRtpx23QIUw4ZhvpF8It/jh+/2TEm2YPMSi3eX5VxUZVXNimJ2cV7W86ouZ7ICxHOWMQMtEtJDrZEPRsY2oEN0brkzgivjggUjkBdcdiK0aDyBpHK9ht1twl49R8RaaWnRsMXdfcZ6sJTVo2WL/auQ3/XINdSoKcGXyODsemTwVvY/PD6hJlZ57eusjISKjOHWo5FI9RrQDjPWgpHgO7tjC28DOSyCvDF6d0SsFclcMBaxW6e+UfaLIuIaJGkCx9jR5KlTo1usOyXwpveqM6NnIJaCnQ6tuR5FxB5jA0H7qcfkCY7yYR8pRxKJUfN53T19mgoulRnUpaDuBOijBd5bVQePLs4DNcah8Rb6XpkV7223UcNj4tLmK01G3ujuiYo6tTI5iEg8pw5BviT/1eC+Bauiio+Uhh4fBvX8McS6o47EmI+iCeCEVb1/T+k2mMgdsmltJRaXJwdf1s+DHjbVvVhZoUG1/Nj7r6EoKrnff6AhepS8zEWwFPGHwwPtMo+7MWIs9qAsR+dVS9AH58EHN8Ueg7K0Iz9t/d8u95unhC2R9Hg20sze3NUpwVKhlu4XbZ5uKRXgm1Qg3VP5p+6pnBfD92+uauT5nx3Vi//bifO6/w7s7+ApFwYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8558c94be41703107f4467a016da7fe0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>0449d553-c88e-4f61-9fca-1d0670f671b2</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:34:54</sys_created_on>
+        <sys_id>00888d4be41703107f4467a016da7fab</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:44:41</sys_updated_on>
+        <ui_id>e5463148-5287-4c75-8c82-f318fcb5615d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUW2vbMBT+K0XPxthxF1q/jZW8rYVt9KVrhSwdxwJZcnVxk4X89x1ZTtp1C5SxMea3c9H5vu9cfLcjUpCaLEso3l2WS16VVbUoisXFedksq6ZciIoBnJOMaNYDZnrWKKCTkZGRqRCdG+o0p1K7YJnmQAsqDA89aI9JQrpBse3tnHv1HOGdVMKCJvXdfUYGZrGqB0vq3auQ3w5AFWtAYYEvkcHZdWLwVvY/PD6hJqK89hkrIqEiI7DxoAUgXsuUg4z0TAvmjd2S2tuADgtM3Gi1PWZ0EmXWhMTcjZPfsPpFEfNaQGkcUuxo0rlTyc07IzncDF4anTwTsTloVOj1dRIRewwtC8ofeoye4LAeDJFyJDEzaj935unTAXAl9aRuDirDmTpazHsrm+DBxXmAgjg02rNhkHpNB2tGOT1GLn2+VmjkrTJPCOrkWueMR+I5dojlK/RfTe5bZmVU8RHL4OP9pJ4+hoibdMyMaRKNCY5bOfj3WG6Emdw+O6ytgOLy5ODL5nnQ06a6FyvLFZM9Pfb+ayiKSux2H3CIHgQtcx4sRvx+/4C7TONupJwROslxQYbOeOMenGc+uBSy8BikxRX5aen/MtpvHhL0yNHDWWKZvbmnhwIrCUq4XzT5cEkzAB1ngPmayj91TeWymL5/c1OJ5392Ui/+bieO6/47FXfwVBUGAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=00888d4be41703107f4467a016da7fab"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:38:40</sys_created_on>
+        <sys_id>53598dcbe41703107f4467a016da7f05</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:47:15</sys_updated_on>
+        <ui_id>21aeb330-b24e-4cd3-bd60-115fe5fda413</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K8HPxthxGtq8jYbAHtZCN/rSdUKWrhMxWfb04SQL+e+7suU0bbcudIUxmN90JZ17zrnHuttFgkezaAI8zS6yKcuzPB+n6fh8khXTvMjGPKcAWRRHilaAJzWwWnNct1Q6X9jtLjVQC5xkCXNag7L7Pe5zYRpJt7fhGFbYSkiO+9Hs7j6OGqoR0YKOZrsnW3bbAJG0AIkX5zVzFYKO3s8R41S2w+2bge5T+r4HrnlAJ8IXccvzydI4go0FxQHblVQaiKOKKk5trbfRzGqHBVTNr5XcHk6shLK90opujPiO+JPUnysBpbHgwmFJgkODObVgcN1YUau+YmkhB+dq6Sp11Uvw3kJJnbRH3jqDeNB4yp5Ez7D8uKrXN0O/hVCdusBW1ozKw4paq0XhLBg/DpDQmVLRphFqSRpdt6K7jFSqZClxkZSyXmNPI5YqoczzTtAgmiywPu/Kt1QLL+IDwuDlfSeefHO+by8jECad5k4w6QaFRw3TorHvELiFQHMfh7gWZy8FgF08zPsI8yGyG2IUI0IZp6kfREqYpKJ6HtrLUH5dcj/53qOrvvepvB9d/oWOkN1HtRDdszeL7vlfim5g9I9l93eJTccvPllHk+5Cao7SylbAvjY1TuizS9Oc45NFWtCiFIx65l+MpUvo95y3iWhoBayfx/kPkF75B0CF/S2MegbxyV4MAAsBkpufmDP8AqEBaUODwwv+Zv9BNk277/9D/oYP+f0Pi5bpjXkIAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=53598dcbe41703107f4467a016da7f05"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d906a726909343107f44f983cda03e7f"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d906a726909343107f44f983cda03e7f^sys_idNOT INc8ca636e909343107f44f983cda03eff,ec350dc3e41703107f4467a016da7f1a"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a07de3a290d343107f44f983cda03e31</block>
+        <comment/>
+        <connected_to/>
+        <decision_table display_value="Claim Document Checklist Rules">6cd71366901343107f44f983cda03e50</decision_table>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Make a decision">578e90270b2313009002cab937673a7d</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:06:48</sys_created_on>
+        <sys_id>c8ca636e909343107f44f983cda03eff</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:47:15</sys_updated_on>
+        <ui_id>d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227jNhD9FVXPjqOLb8pLkSYbdIHuBs2m+9JmBYoaxcRSlEtScdLA/96hRNnyNbHjAk37lHB4OzNzeGbkZ7co9aTU6rY4V4rdC/fs97uOy4Sx4f/PriA5uGduCpQpVoiYkwS423EfCC/NxAUnLHfSgpY5CNzTcVOmJpw8fd26gI4ZTyXYuyZE4hUapHv2vDKlnyZgLzxzv2jJxD1uZymOgnRAAkqGXhKEfuh5kefhMInC4WAYkizDdc3GSwvd+cVC3+aSuQ7tqrmokKlB1e+48KhBpIAXZ4Qr6Lg5ESnRhXyaWySQ9FrwhWHMhMbTXLP4UbG/8Oig3zcLM0APKdST82Fs41ab6bhgFK4nGgHWFk0SbvfQgpe5+Fy7YSIOGSm5biKOllLheTAxoA0KCyn7Mi6mN82FV0xU/tlJXlDC5yOiMQpJqUGZtAAHk7w4J5MJxiaeyOKBVZsRS9695zjoZryY4qWGRV1CDfAuxoh0r9B+WZm/EsmMF5/wGNw8q7yP/yzNvbUfFnFcO40LFJVsos/xuAew4GaddVbWwVmwckDToR8OBpHnh73Q94ZZr5dFo5CmxAuh722j6aWlqXMxBvqdM6Wdm5LD4aydR7shLomIl9Ag2UxcOthE3Fvr3TavLXFl6y7LXd/bTV4ty1dyNwyWqaueVNwA2ULjNfz/B1Jj6B9AStwbl9Jk8VQU09MmUvVJIE/HRQ4/1gf+UXpemDKhQGrcTtI0ZiIWMI2n6EwxxTNMmnAKUqa3zSmMQox7VywKiKTjFaMETjSkseF3M7X8GEn14GpkZvqbSTflRKnYkPCHeqbNAfyHa/Ltw6+HvGN4BFrqmknNE5aliAnn6y/1phQOTjjNzcrRY6KdnGh09NB3elFRs3mkIzoYhCOSbX6kYbu6fGhB3+CNfZq0Ob55l8crKj1vv5pSl/UG/hWTqHFNKFuRrDSvyUVmVsVNhK0PnkngXOd2J2U9qU0gZnfzp35xXHz+MfAFBt+KboV7CdcyNjt5uUzp3V6+C917ezEnQk1BrpXyJZHJMXYM9Uvh33Vl2LX0MFmoKpdT5dZKQ48maZJFPRr2RwFKQzDq+ckgTPwgDQkk7fp9Xjm0Wr1X3LQCUQ0rbW0X7xeq9x4qMdpTJf7rRfoBSWIijtU0M2mtLj8CicdExYkkYkWg/HWy2oJ8IC9x8+lVhdnycpgFWT+L/GHoBZ7nezTJgEZpEPayARlGSYuXvylwflpg3Izc8jIpCg5E/DOk3Ld0HUZKf6vs2hQcl7Jv5xATlJfYPxZ6DHLKVFsNN3y5ZJYGx2JS2BskoUdCD2VtvfnpQ4tJH2ukznUL6Q4ntnEqeHecei9CdygZ7wzj6pNUTZqmrlbV7OPi96GaMhBhWwwQef0Nn9uj3oIWpfmKYHlcUWFB6+fnC0yu+Sbxu7SUGDzdXSyczdZZ/4odh/X+r/BlvrH6zeC2dmWzg9v6/5cY//oP87f1/ycnzudCgHNy0srGlh7/U4HYWstyO97Ub/8MhOt2Zz1uDO3Gekfj/wIwfw9gwV7Awg0dv98Sh8dYCYp9gypNsYTYqxO+qhlLLPh3qMfy70a1cly2n/XxxCN9wufA6Fwn0DQt5HejXwvb7G9MtjgSfhYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">24350dc3e41703107f4467a016da7f1a</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 15:20:27</sys_created_on>
+        <sys_id>ec350dc3e41703107f4467a016da7f1a</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 15:47:15</sys_updated_on>
+        <ui_id>0449d553-c88e-4f61-9fca-1d0670f671b2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VUTYvbMBD9K0XnEOSPWElugbCw0Hahu+ylLGZijxNRWXIlOdk05L93FH8kpPS2UOqT50nz5r3xwydmWt+03r2YlXNyq9ny+9uESR0wej8xDTWyJVOwQcUmbA+qDTW9ltI1Co6vV6TYSVVa7EkasNTr0bLl6e7IHxvMO8ole/ZW6i21y5IqDotFxTMUScrjhPMsiotYJBU9GQgR0b2h8XOv6U5iIKfSDbTGlkFDxPmE4btHXSINqkA5nLAadAne2OOIWITySasrsJPad/5qeHfyF5HHs1m4WCE5KnrzY5n3ixl2YmSBT42XRneIh40aFmZUW+uvnf6wUqygVf5mpa0jPmyC6KCil1Q978zh2zDwQeqLw/5QmQLUWIGnPWxajy58BlRYE1FeQ9PQdvLGmr28NJOWerpVVEwrZQ40NMRhCkUQPqUdwfSB8PUFfgUrg4svREPN54v7/Gcb5nY+esV5Z5ouuMLKxq+Ibo+9uPNkjBdodyCia76yWKR8Nk8wjQRPIi6qNM0E8CgrQVSL2Qfmb22KNizl0+N6CKHgWCXz2VxQAP8MYZbehHA1KL930sew7NlzIh6zGH9gFpP430TR2/b/S2Jn+C9xfAvx6+hcl5MSC+lo6kvAHoefYjg40ueWxS10MPZH0HvFzr8BCFiz/14FAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d906a726909343107f44f983cda03e7f"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d906a726909343107f44f983cda03e7f"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d906a726909343107f44f983cda03e7f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 13:46:25</sys_created_on>
+        <sys_id>59166b26909343107f44f983cda03e79</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 13:46:25</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d906a726909343107f44f983cda03e7f</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 13:46:25</sys_created_on>
+        <sys_id>e5166b26909343107f44f983cda03e84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 13:46:25</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d906a726909343107f44f983cda03e7f"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d906a726909343107f44f983cda03e7f"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>process_claim_submissions</internal_name>
+        <label_cache>[{"name":"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b.answer.result_elements.u_required_documents","label":"1 - Make a decision➛Decision Table Multiple Result Record➛Result elements➛Required Documents","reference":"","reference_display":"Required Documents","type":"string","base_type":"string","parent_table_name":"var__m_sys_decision_multi_result_element_6cd71366901343107f44f983cda03e50","column_name":"u_required_documents","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["required_documents"]}},{"name":"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b.table_name","label":"1 - Make a decision➛Decision Table Multiple Result Table","reference":"sys_decision_multi_result","reference_display":"Decision Table Multiple Result","type":"table_name","base_type":"table_name","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["required_documents"]},"attributes":{}},{"name":"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b.answer","label":"1 - Make a decision➛Decision Table Multiple Result Record","reference":"sys_decision_multi_result","reference_display":"Decision Table Multiple Result","type":"reference","base_type":"reference","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["required_documents"]},"attributes":{"decision_table":"6cd71366901343107f44f983cda03e50"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Claim Record","reference":"x_snc_insurance_0_claim","reference_display":"Claim","type":"reference","base_type":"reference","usedInstances":{"dbcc14b2-8e94-43b5-9349-0f505e696d3d":["record"]},"attributes":{}},{"name":"Created_1.current.claim_type","label":"Trigger - Record Created➛Claim Record➛Claim Type","reference":"","reference_display":"Claim Type","type":"choice","base_type":"choice","parent_table_name":"x_snc_insurance_0_claim","column_name":"claim_type","choices":[{"label":"-- None --","used":false,"sequence":-1.0,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"sequence":0.0,"reference":false,"label":"Motor","image":"","rawLabel":"Motor","selected":false,"missing":false,"value":"motor","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Motor"}}},{"used":false,"sequence":1.0,"reference":false,"label":"Health","image":"","rawLabel":"Health","selected":false,"missing":false,"value":"health","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Health"}}}],"usedInstances":{"df5835fc-339b-455c-91af-273c3511974d":["u_claim_type"],"d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b":["u_claim_type"]}}]</label_cache>
+        <master>true</master>
+        <name>Process Claim Submissions</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Process Claim Submissions">d906a726909343107f44f983cda03e7f</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>837d27a290d343107f44f983cda03eca</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:38</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=837d27a290d343107f44f983cda03eca"/>
+    <sys_variable_value action="delete_multiple" query="document_key=837d27a290d343107f44f983cda03eca"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=837d27a290d343107f44f983cda03eca"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=837d27a290d343107f44f983cda03eca^sys_idNOT IN4f7d27a290d343107f44f983cda03ecb"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>837d27a290d343107f44f983cda03eca</id>
+        <name>Process Claim Submissions</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_id>4f7d27a290d343107f44f983cda03ecb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:45</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=4f7d27a290d343107f44f983cda03ecb"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=837d27a290d343107f44f983cda03eca^sys_idNOT IN437d27a290d343107f44f983cda03ecd,8f7d27a290d343107f44f983cda03eeb"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Process Claim Submissions">837d27a290d343107f44f983cda03eca</model>
+        <model_id>837d27a290d343107f44f983cda03eca</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_837d27a290d343107f44f983cda03eca</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_id>437d27a290d343107f44f983cda03ecd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=437d27a290d343107f44f983cda03ecd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Process Claim Submissions">837d27a290d343107f44f983cda03eca</model>
+        <model_id>837d27a290d343107f44f983cda03eca</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_837d27a290d343107f44f983cda03eca</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_id>8f7d27a290d343107f44f983cda03eeb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=8f7d27a290d343107f44f983cda03eeb"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=837d27a290d343107f44f983cda03eca"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=837d27a290d343107f44f983cda03eca"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=837d27a290d343107f44f983cda03eca^sys_idNOT IN5b7d67a290d343107f44f983cda03e1b"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">837d27a290d343107f44f983cda03eca</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:46</sys_created_on>
+        <sys_id>5b7d67a290d343107f44f983cda03e1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:46</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediVGygeU0rdZ2tFWmp1qKbP7UHUjx7HBWmMziZOWGfW/73U+IOSDQgmz9KmKbexzj88997oPP0yOfMLNK3OKfE7MnsmEIqFAfLpaEhhWetgTaKHnFkgESMlwZV6pMCY9k4ZyMSWLJUcKFlPEIxiUYUBC88rumQniMblfRbcB7AS/T7fJ9zTzafh+9iKBPSaiOEQCE8/yMEdsASsCFsHeq7/yheN8GM8ZD0IizKuHx565RCHsq/SZPypTTB+MKUYjh1jYtV3HsSznsm/7F65vO4GLiGXBhlUSKkBVAxebKMmzIiIgwZqAGk0hQcGd4Kv1ijmwnFGyQM8R+w67X1p6HSWAHZNsbv3p5Txkw3guGSZ3S8WkyEYynNmk5PFCfMnwawYJRTFXBYMwEkewH1lqyBpEjojez+XTpDjwExNpdPkklxjx9RdSKmR+rEikCaeMA/Vexk0k4zBFP7kZ302uvb8/Tse/30y8yc39dHI7nt5cmy9pXN63WO+YIcyxeFk4L+tr/8QI1xcYrSIPbrJnRjhkS/URK5YUcnvpbSQ8liJgKSs1GeNiKtqWcRH9Lh1bVquScenEQs3/3PxZV242eJhuLy4QCghq0a1PS7otR94ATTWQUI5ul4LzkX0k3Les/0nEuRu9VcNPSKjIU9JDQeCVWIKUh411iDIg/HpzHoyz2Qxkz8QyVtGros5ie3lVwWEs4Afe+j7qOk5pW/P3mUWA5gGy8J58izPSP4Al0YKqHD/9nB8wiYUhhYHjEDhSBlyzURxmpCC1NOjtAs1yomFjTrAqaYN+jcpff7AoYmJWCqYNS7qgDoavyogKyz0Gw2OXKV6/kqQSTyXVD85z26bUJ9SxhjrLbcv1qW0NrQGigWtZ2CnleR1MK0pVEcxJ8v2wbI9SqfI9br9KcQ7eKufKXlJOtvOgIEFLJDeVcTfQ7I6gORpaxRzdg9xxLcts+HpbnbtC67gzQEGi27mgiHGfyr+HP1Iun8B3j/dGKkMyC2Usgqop6SMMBn+3VpzGFX2E/92NYrPC+CW/1F/PzSE3l1LIGolVB97oUtsfkT6xwBJdcEN/MBr5GDmUDi+GxLEr3riB0YjtXXjiK9eeNOmmzR8bhZw06f8AZzwCYM0lDwZ4vD/mwmx0x2zuffjg05wID6CGHtdOV7PDGWcBKea6zfba0ckmv4/NeHo5wgN7OMRDePFAxtM+8ZHddwZoNLxwLweVjK9B2QVTNTDzU95B+gWrgbS4wdds6rwe9qeUbUSU0uXo6Bqe/hxl55XKp74hI/UXGRqaXeN2s9C4J1AM04fxqWq6VPNaNQckv8H4FhLdGX6R4kMDuhM+xAS8FPYhrgXZufUeFUUl25dw9OuM9C8HI+o2+xEdNfnRBkw7zLPvRfaUQtIqqqamZN/ETBrzu7WLeENuVWRSbi929D9dkWJ3TopzOlLco3uuIhdbn6RvAfuO6l3ahHRW9KQgnqSNts2okf9rkgSGvzLUnAC3HLpsONnQME5YV7LuuVb1YNjIm5+TFTR9J1VSrqUBE0b4U2g5TVWr6KbbtzUJhmgwcFs67VH1bd0E6BW8Z1/jDpZI0qS4nYXusH2rezaWulJCbStizyLWadTNley4qBtr2WtRH1+ldv1noAHFmdafx/8AhaVCiNUfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=837d27a290d343107f44f983cda03eca^sys_idNOT IN977d67a290d343107f44f983cda03e01"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">837d27a290d343107f44f983cda03eca</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:46</sys_created_on>
+        <sys_id>977d67a290d343107f44f983cda03e01</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:46</sys_updated_on>
+        <ui_id>dbcc14b2-8e94-43b5-9349-0f505e696d3d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1TXUvjQBT9KzLPbUiatmrflhZhwVVQ8cWVcDNzowOTSZwPtVv63/cmmbT1Y0VBlhV23uZ+zTln7rlaMSnYjI1RxMlhMuVpkqajOB4djJN8mubJSKSAmLAB01AiVRrklRF0vwflm8BqNTcIDkWWRNwbg9qt15QX0tYKlpehjCL8VipBeTa7uh6wGgxNdGjYbPUs9V5ICnJUVHrWY3qO0S3r5i4q7kvClck+eBw6FyGz931BGWpq4CTxgOGjQy2QgBSgLA5YCVqAq8ySzZzxFCDS4lSr5abiVmrXES3h0cpf9PI4buoKJGY8iLC5ZkGgLlwswME5TebOm41eleRoO00EFuCVm+/GuoLT2slKdy0OctV3V8qX+qRThG0G7PyHtwQC64Zng7yjVZzfVg9nPcgjqVtJAkVVcVCbGzhnZO5dA2fFUGGrcQl1LfVNVpvqXrbNBKWMbhRdokJVD/SmlTc6At7gjkhViI4ovmjDl2BkQ+IHjaHm9YDZpZ0rsHZLhTTM7nyDpCMWKGStCq0EWbsJTTM3snbf6Kl7DMDXg7D08ejNDcPtQrW7bneW3uCdl4Z2vl8t+9PHcSpWK5HmqQA+Go7HCR+OY9wf5kUMw/28gHzEpxOY5BFo+4AmMmjpR7KgnI189nLua176y69/zLfvULX37ZFEJewrMgffOiyJtsOsk/2pdS9Ccu8yJDfu/TT7JtO4Pf9N/O+aOJ+8tW78cLtdOzO3Rn7MrOaZ1NYbaP4zzrgCWb703DyEP2aGd6DrzXDR/vrraHs/PI8d7/bunXSJ4IPJp9ng4CsZIND48g74095f/wZceZ5TswkAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=977d67a290d343107f44f983cda03e01"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=837d27a290d343107f44f983cda03eca"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=837d27a290d343107f44f983cda03eca^sys_idNOT IN1f7d27a290d343107f44f983cda03efe,177d67a290d343107f44f983cda03e00,8b7d27a290d343107f44f983cda03efc"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">607de3a290d343107f44f983cda03e33</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">837d27a290d343107f44f983cda03eca</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id>d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_id>1f7d27a290d343107f44f983cda03efe</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:38</sys_updated_on>
+        <ui_id>db35e9a5-da6b-48dd-af64-962f5401af7c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91UwY6bMBD9lcpnFBEIEHKLNlpppW1X6q72Uq2iibETq8amtkk2jfLvHQcDaare9tJy8jwzM+89njgR3bqmdfZFL60VW0UW394iIpTH8HwiCmpGFkTChkkSkT3I1td4rIRtJBxfR4TuhKwMC0MaMNjrmCGL082VqLAhhrLkcc6KdBYnaRzn04QmRcrxyaEopjiw27ogj2H7DRl3bHxpnRFqG+rH0PLcg9pUnsI0jiPC3h1TFcPtHKRlEalBVeC0OQ6IYVA9KTkCO6FcJ6+Gdyt+4sYky/yLnKEgGrQP5Tr40sF8BQ6QS0tdawabtKDMdlZUjEMr3d011r3w1DihVdfiYCP7bi3bWn3pnCDDgKvP0FokwRqv1FMPOvjzTh++9izvhbrYEi6lpiCHChyat2md53MiTLIaB61raBq0dN0YvReXZuRST7YSiwmX+oBLfYQmQD3xCRoLk3vEVxf4FYzwKj7jGGw+R8Qe7Z0Ea0ctaOL6R+uZdMqChnVng2+hRjRuiQv2LNA9R0NIQdkDjh5TWs6zLN9AUsZlOkunccFnM17OU1pBnLI8+4AUFzHj6TybF5jgP1Ocz65SvOzp3dINOa40bS9O4+Dfw7wKN58eVmOikw9MdJr8Q4HG5f9DnjsL/hLqNx/ibsHgKxUWebx47KH/QfuLI+ZJ0GvooM13r2DEzr8AksEjD+oFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6c7de3a290d343107f44f983cda03e34</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">837d27a290d343107f44f983cda03eca</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Decision">b1f542d673331300612c273ffff6a7c7</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:46</sys_created_on>
+        <sys_id>177d67a290d343107f44f983cda03e00</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:38</sys_updated_on>
+        <ui_id>742cd5e8-a702-4efe-b4e0-62ef177b6225</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/91UTY/aMBD9K5XPEQoJEMINLVpppW1X6q72Uq3Q4Nhg1bFTf8BSxH/vmDgJpeptL21OnufMzHsvTzkR7V3jnX3RS2vFVpHFt7eECBUwPJ+IgpqRBZGwYZIkZA/ShxqPlbCNhOPrgNCdkJVhcUgDBnsdM2RxurkSFTakUJY8nbEin6RZnqazcUazIuf4zKAoxjiw3bogj3H7DRl3bEJpnRFqG+vH2PLcgdpUgcI4TRPC3h1TFcPtHKRlCalBVeC0OfaIYVA9KTkAO6FcK6+Gdyt+4sZsOg0vcoaCaNTel+voSwvzFThALp46b3qbtKDMtlZUjIOX7u4aa194apzQqm1xsJFdt5a+Vl9aJ0g/4OozeIskWBOUBupRB3/e6cPXjuW9UBdb4qXUFGRfgUPzNt4FPifCJKtx0LqGpkFL143Re3FpRi71aCuxGHGpD7g0RGgENBAfobEwukd8dYFfwYig4jOOweZzQuzR3kmwdtCCJq5/+MCkVRY1rFsbQgs1onFLXLBnke456UMKyh5w9JDSkk6nswKyMi3zST5OCz6Z8HKe0wrSnG3gA1JcpIzn8+m8wAT/meLZ5CrFy47eLd2Y40pTf3EaB/8e5lW8+fSwGhKdfWCi8+wfCjQu/x/y3Frwl1C/hRC3C3pfqbDI4yVgD90POlwcMU+CXkMHbb4HBQN2/gV/B55B6gUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">a07de3a290d343107f44f983cda03e31</block>
+        <comment/>
+        <connected_to/>
+        <decision_table display_value="Claim Document Checklist Rules">6cd71366901343107f44f983cda03e50</decision_table>
+        <display_text/>
+        <flow display_value="Process Claim Submissions">837d27a290d343107f44f983cda03eca</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Make a decision">578e90270b2313009002cab937673a7d</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_id>8b7d27a290d343107f44f983cda03efc</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:38</sys_updated_on>
+        <ui_id>d3b3dac2-441c-40e7-bf0a-7bfab2c65a5b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY23LbNhD9FZbPsgySuvql49rxNDOJM7HdvLQJBwRBCxMQVAHQsqvRv3dBgBIlUZbVyplk8iRhcTu7e/YA4NwvSj0ttborzpVi98I/+/Nzx2fC2OD/3Bc4p/6Zn1LCFCtEzHFCud/xHzAvTccFxyz30oKUORUwp+OnTE05fvq0cwCZMJ5K6vaaYglbaCr9s/lGF0thfpgOcEjwECVhFEQIjRGCZjKOhoNhhLMMFrSYzvxLB9J750DuAq+fpsautGTi3rXfuUVua2MhUwOq3/Hpo6YipYAmw1zRjp9jkWJdyKelRVKcfhB8ZZgwoWE13wx+VOwf2C/s983AjIKDhNrOZTN2YbPm7BJrDEhKokvphpJJwQhVNjQpzXDJ9UXTZgd8mGpw1U7ROOH17IKXubi2AfGXC9RZAkupAASdGk8NdOdHdjspZjc1yismqqC4Tl4QzJctrCF0SakNnrlPOTUJj3M8nUJA46ksHlg1GbDk3XsOjW7GixlsapjXxcQA70JgcfcK7JeV+ROWzHjxHpaByYuOr54UcEqplS8QxPjv0iCxnjkfYhsGM4VINtXnsMEDdXAXnW1u23CtuD0g6TCIBoMxCqJeFKBh1utl41FEUowi2ke7yH7pyO5dTCj5ypnS3k3J6eHcx2OMEhIm7dwngzbu3zkndjnnuL/i4Tr9bxp2VwEBer4EgKYvrIAoXC8ASGVcA9xRDFt+/ZClkd1SLMnkilFu8lrl5tsUDGTxgUoJc+NSmgSfimJ2WgfdrkTl6aTI6a92wb9KhKKUCUWlNiDTNGYiFnQWz8DFYgZrmIxDF02Z3tWnIDYxzN2wqCoOG0ZJOdY0jU2l1F37Ch1XxWyxmglfDJeIGR6b6P5ie5oEgz9c4y9vPv4XjaCPlJTa0rSWB1mKGHO+rQI3pfCgw6t3Vp6eYO3lWIPrh2rAiAwG0Qhn7RoQNc+/Nw2QLbhd5dta2Cj7i9pY1/zxjr0eOs6pN1/6ecUkSGod3UZwK4mt05OZUXEddOcXMjmt19mTp+0818FZtMnMUfAFx8AXLrYlLzpI89axuc7LdZY/7+VPe5vAQs2o3LpLrClRDtFkIHsKfrfl47mhh2lHjyRpko17JOqPQtCOcNQLkkGUBGEaYZo07w/nFezN28OGM05BqmbsDrGmilSzvWvbsbw97Lk+bEmJvU+0KMnoSErynV4Svs114AF4ZdIH53ZmOFJt/iqVMMEqTiQWG7oXbDPeXQYOI/cwC7N+Ng6GEQoRChBJMkrGaRj1sgEejpMGuf9Q1PtthaQdnyN3UhScYrHJbEB4elWF6n8w+/UPyVegdrDzBHBpOy7xX4OJTBBewg240BMqZ0w1hbnlFZe5PB/Gx6g3SCKEIwQKu31R69MGH99aPN6HBp5noB7MzPDnYOaPIrrHo/Rnw1u79jKm9qJQHb1vV9/tLCXpGJ4IlI5Rv+UDxqi3ol1p3k4sjyuqrYpjPr8Ajpi3WdAlpYRw6u5q4GKxXTsvmLG3kPajrgvJfm+5s6DbXTno1bOvbl7+qeP4r56TE++6ENQ7OWkkaMfL5n0BeBvDctdue2X8TjHXzffEpDY0nxPPPHf2AAsOABYeBCxqeecEDQV5jJUgcNFRpTnlaYwsMzaFZY0u34fErH+1s/Jy2az011SY9AkqiZGlmIBpVsivRvZWtsW/isZ3ODsYAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=837d27a290d343107f44f983cda03eca"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=837d27a290d343107f44f983cda03eca"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_837d27a290d343107f44f983cda03eca</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_id>037d27a290d343107f44f983cda03edb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:45</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_837d27a290d343107f44f983cda03eca</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:45</sys_created_on>
+        <sys_id>c37d27a290d343107f44f983cda03ef2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:18:45</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_837d27a290d343107f44f983cda03eca"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_837d27a290d343107f44f983cda03eca"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>d906a726909343107f44f983cda03e7f</sys_id>
+        <latest_snapshot>837d27a290d343107f44f983cda03eca</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch3-hotfix1-06-18-2026_06-19-2026_0938.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=d906a726909343107f44f983cda03e7f^sys_idNOT INeb7d67a290d343107f44f983cda03e43"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"eb7d67a290d343107f44f983cda03e43","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>d906a726909343107f44f983cda03e7f</plan_id>
+        <snapshot>837d27a290d343107f44f983cda03eca</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-16 14:18:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>eb7d67a290d343107f44f983cda03e43</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-16 14:26:39</sys_updated_on>
+        <trigger display_value="">ba4f2f6690d343107f44f983cda03e2f</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=d906a726909343107f44f983cda03e7f"/>
+</record_update>
