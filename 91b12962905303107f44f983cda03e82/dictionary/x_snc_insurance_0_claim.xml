@@ -40,6 +40,7 @@
         </element>
         <element label="Claim Number" max_length="40" name="claim_number" type="string"/>
         <element label="Fraud Risk Score" max_length="40" name="fraud_risk_score" type="integer"/>
+        <element label="SLA Explanation" max_length="400" name="sla_explanation" type="string"/>
         <element label="Payment Transaction ID" max_length="40" name="payment_transaction_id" type="string"/>
         <element choice="1" label="Surveyor Requirement" max_length="40" name="surveyor_requirement" type="choice">
             <choice>
@@ -74,6 +75,7 @@
             </choice>
         </element>
         <element label="Incident Date" max_length="40" name="incident_date" type="glide_date_time"/>
+        <element label="Approval Pending Since" max_length="40" name="approval_pending_since" type="glide_date_time"/>
         <element choice="1" label="Payment Status" max_length="40" name="payment_status" type="choice">
             <choice>
                 <element inactive_on_update="false" label="Paid" sequence="2" value="paid"/>
@@ -89,6 +91,13 @@
             <choice>
                 <element inactive_on_update="false" label="Motor" sequence="0" value="motor"/>
                 <element inactive_on_update="false" label="Health" sequence="1" value="health"/>
+            </choice>
+        </element>
+        <element choice="3" default="low" label="SLA Risk" max_length="255" name="sla_risk" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
             </choice>
         </element>
         <element label="Claimant" max_length="32" name="claimant" reference="x_snc_insurance_0_claimant" type="reference"/>
