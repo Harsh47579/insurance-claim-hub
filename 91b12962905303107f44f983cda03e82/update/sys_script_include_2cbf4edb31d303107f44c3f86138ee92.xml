@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_insurance_0.MockPayment_Gateway</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>MockPayment_Gateway</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var MockPayment_Gateway = Class.create();
+
+MockPayment_Gateway.prototype = {
+    initialize: function() {
+    },
+
+    pay: function(claimNumber, amount) {
+        return {
+            status: "Paid",
+            transactionId: "TXN-" + Math.floor(10000000 + Math.random() * 90000000)
+        };
+    },
+
+    type: "MockPayment_Gateway"
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-18 15:30:12</sys_created_on>
+        <sys_id>2cbf4edb31d303107f44c3f86138ee92</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>MockPayment_Gateway</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_script_include_2cbf4edb31d303107f44c3f86138ee92</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 17:15:44</sys_updated_on>
+    </sys_script_include>
+</record_update>

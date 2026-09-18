@@ -1,0 +1,1087 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>rule based sla risk assesment for open claims</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>sla_risk_assessment</internal_name>
+        <label_cache>[{"name":"flow_variable.sla_explanation","label":"Flow Variables➛SLA Explanation","type":"string","base_type":"string","usedInstances":{"df574a9c-8b17-472c-9016-f31d5b07dc6d":["sla_explanation"]},"attributes":{"sourceUiUniqueId":"","sourceType":"","sourceId":"","uiUniqueId":"a6496ccb-7281-482d-a568-39a7e8238da8"}},{"name":"flow_variable.sla_risk","label":"Flow Variables➛SLA Risk","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"df574a9c-8b17-472c-9016-f31d5b07dc6d":["sla_risk"]},"attributes":{"uiType":"string","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"e1396c44-1aa9-44a4-bf59-d8fda716c393","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item","label":"2 - For Each➛Claim Record","reference":"x_snc_insurance_0_claim","reference_display":"Claim Record","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item.reported_date","label":"2 - For Each➛Claim Record➛Reported Date","reference":"","reference_display":"Reported Date","type":"glide_date","base_type":"glide_date","parent_table_name":"x_snc_insurance_0_claim","column_name":"reported_date","choices":[{"order":0.0}],"usedInstances":{}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item.checkpoint","label":"2 - For Each➛Claim Record➛Checkpoint","reference":"","reference_display":"Checkpoint","type":"choice","base_type":"choice","parent_table_name":"x_snc_insurance_0_claim","column_name":"checkpoint","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"label":"Intake","sequence":0.0,"used":false,"reference":false,"image":"","rawLabel":"Intake","selected":false,"missing":false,"value":"intake","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Intake"}}},{"label":"Doc_Verification","sequence":1.0,"used":false,"reference":false,"image":"","rawLabel":"Doc_Verification","selected":false,"missing":false,"value":"doc_verification","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Doc_Verification"}}},{"label":"Fraud_Review","sequence":2.0,"used":false,"reference":false,"image":"","rawLabel":"Fraud_Review","selected":false,"missing":false,"value":"fraud_review","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Fraud_Review"}}},{"label":"Survey","sequence":3.0,"used":false,"reference":false,"image":"","rawLabel":"Survey","selected":false,"missing":false,"value":"survey","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Survey"}}},{"label":"Adjuster_Review","sequence":4.0,"used":false,"reference":false,"image":"","rawLabel":"Adjuster_Review","selected":false,"missing":false,"value":"adjuster_review","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Adjuster_Review"}}},{"label":"Settlement","sequence":5.0,"used":false,"reference":false,"image":"","rawLabel":"Settlement","selected":false,"missing":false,"value":"settlement","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Settlement"}}},{"label":"Approval","sequence":6.0,"used":false,"reference":false,"image":"","rawLabel":"Approval","selected":false,"missing":false,"value":"approval","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Approval"}}},{"label":"Payment","sequence":7.0,"used":false,"reference":false,"image":"","rawLabel":"Payment","selected":false,"missing":false,"value":"payment","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Payment"}}},{"label":"Closed","sequence":8.0,"used":false,"reference":false,"image":"","rawLabel":"Closed","selected":false,"missing":false,"value":"closed","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Closed"}}}],"usedInstances":{}},{"name":"flow_variable.sla_risk_points","label":"Flow Variables➛SLA Risk Points","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","choices":[{"order":0.0}],"usedInstances":{"d9dc875b-2a1d-488b-8ea9-2c743423bc30":["condition"],"322168c7-8b50-4ce9-9221-3b8ce98ac249":["condition"]},"attributes":{"sourceId":"","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"integer","uiUniqueId":"5a3bd1ae-2edc-4f85-9a84-2cdee1444fa5"}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item.approval_status","label":"2 - For Each➛Claim Record➛Approval Status","reference":"","reference_display":"Approval Status","type":"choice","base_type":"choice","parent_table_name":"x_snc_insurance_0_claim","column_name":"approval_status","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"label":"Not Submitted","sequence":0.0,"used":false,"reference":false,"image":"","rawLabel":"Not Submitted","selected":false,"missing":false,"value":"not_submitted","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Not Submitted"}}},{"label":"Pending","sequence":1.0,"used":false,"reference":false,"image":"","rawLabel":"Pending","selected":false,"missing":false,"value":"pending","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Pending"}}},{"label":"Approved","sequence":2.0,"used":false,"reference":false,"image":"","rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Approved"}}},{"label":"Rejected","sequence":3.0,"used":false,"reference":false,"image":"","rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Rejected"}}},{"label":"More Info Requested","sequence":4.0,"used":false,"reference":false,"image":"","rawLabel":"More Info Requested","selected":false,"missing":false,"value":"more_info_requested","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"More Info Requested"}}}],"usedInstances":{}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item.approval_pending_since","label":"2 - For Each➛Claim Record➛Approval Pending Since","reference":"","reference_display":"Approval Pending Since","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"x_snc_insurance_0_claim","column_name":"approval_pending_since","choices":[{"order":0.0}],"usedInstances":{}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item.assigned_adjuster","label":"2 - For Each➛Claim Record➛Assigned Adjuster","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_snc_insurance_0_claim","column_name":"assigned_adjuster","choices":[{"order":0.0}],"usedInstances":{}},{"name":"flow_variable.approval_cutoff_date","label":"Flow Variables➛Approval Cutoff Date","reference":"","reference_display":"","type":"glide_date_time","base_type":"glide_date_time","choices":[{"order":0.0}],"usedInstances":{"f6396b9f-f6b0-4904-a9ed-56db4d8d2b44":["condition"]},"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":"","uiUniqueId":"78bf6ba9-d144-4948-ae7c-1b8d800488e0"}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item.fraud_risk","label":"2 - For Each➛Claim Record➛Fraud Risk","reference":"","reference_display":"Fraud Risk","type":"choice","base_type":"choice","parent_table_name":"x_snc_insurance_0_claim","column_name":"fraud_risk","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"reference":false,"image":"","rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"label":"Low","sequence":0.0,"used":false,"reference":false,"image":"","rawLabel":"Low","selected":false,"missing":false,"value":"low","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Low"}}},{"label":"Medium","sequence":1.0,"used":false,"reference":false,"image":"","rawLabel":"Medium","selected":false,"missing":false,"value":"medium","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"Medium"}}},{"label":"High","sequence":2.0,"used":false,"reference":false,"image":"","rawLabel":"High","selected":false,"missing":false,"value":"high","parameters":{"name":"x_snc_insurance_0_claim","dependent_values":[""],"dependent_values_map":{"":"High"}}}],"usedInstances":{}},{"name":"flow_variable.claim_age_cutoff_date","label":"Flow Variables➛Claim Age Cutoff Date","reference":"","reference_display":"","type":"glide_date_time","base_type":"glide_date_time","choices":[{"order":0.0}],"usedInstances":{"dcd3e5ae-2136-48b8-b109-303036e3edd9":["condition"]},"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":"","uiUniqueId":"5c3006d7-ee7f-4333-ac2b-18d8b9995324"}},{"name":"c741b60c-9d12-405c-a95f-097e794316d7.Records","label":"1 - Look Up Records➛Claim Records","reference":"x_snc_insurance_0_claim","reference_display":"Claim Records","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"7bd7228b-889a-4002-8948-3b2f422472d8.item.completeness","label":"2 - For Each➛Claim Record➛Completeness","reference":"","reference_display":"Completeness","type":"integer","base_type":"integer","parent_table_name":"x_snc_insurance_0_claim","column_name":"completeness","choices":[{"order":0.0}],"usedInstances":{}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>SLA Risk Assessment</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:40:48</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8bf9ea47e41343107f4467a016da7f85</sys_id>
+        <sys_mod_count>78</sys_mod_count>
+        <sys_name>SLA Risk Assessment</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_hub_flow_8bf9ea47e41343107f4467a016da7f85</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:45</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>d3810bc3e4d343107f4467a016da7fe0</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_variable_value action="delete_multiple" query="document_key=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=8bf9ea47e41343107f4467a016da7f85^sys_idNOT IN4ff9ea47e41343107f4467a016da7f86"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>8bf9ea47e41343107f4467a016da7f85</id>
+        <name>SLA Risk Assessment</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:40:48</sys_created_on>
+        <sys_id>4ff9ea47e41343107f4467a016da7f86</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-17 22:40:48</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=4ff9ea47e41343107f4467a016da7f86"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=8bf9ea47e41343107f4467a016da7f85^sys_idNOT IN835aa287e41343107f4467a016da7fd5"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <generation_source/>
+        <name>Repeat</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:42:27</sys_created_on>
+        <sys_id>835aa287e41343107f4467a016da7fd5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <trigger_definition display_value="Repeat">f63f0d94c32222002841b63b12d3aeed</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/3VSS2vjMBD+K4vOqZHj7Hbr28IS6KFbaEsvpZixNU4Eo0dlOa235L935NgmtNT4om+k78U8vQuCGkmU4g49QhQroW3EYIEeBo+M70grrFQfIGpneW7AKoguDKKMoceVaIMzD2g8QeQHLVDHoAsKgyhzKVfiANTj/dBdK+ZjBgsmMYdZcZwzkF9dyguZ8/9DyrKQpZQ8Vbpj6uFxusRIs9ekAlpRPj2vhIfAfDGpvX8a6SSYNz/bjbraNMWaPynXvzd5/auo87UqAOuCCb908Nlh/KaL85T4FtEqVEsFX4oKCOrW0rDc2HPXp0gG3jr9HyeqgC1yiGbKuxyrqYu5BqcbvPWjlxGJUNPckaPe2H+nHKlFbKGneNZi3zEfB2TPycVkqb3fu9e7WXCr7RhwGpJrgJYTxBh03UfsUvNIaJioMuC9trvKB3fQ42P2YrKxuqwl98qind7ZDJpkPOOKINsy/neEHyHolOKGafjxcUxfvfRJ95RjclydQh+XBdlqpGnBuiZoH/+wwGHeyOPzBzleYq/sAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>repeat</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=8bf9ea47e41343107f4467a016da7f85^sys_idNOT IN2deae6c7e41343107f4467a016da7fe0,cc2afa07e49343107f4467a016da7fa7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:44:48</sys_created_on>
+        <sys_id>2deae6c7e41343107f4467a016da7fe0</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:19:50</sys_updated_on>
+        <ui_id>c741b60c-9d12-405c-a95f-097e794316d7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1W32/aMBD+V1CeI2QKpR1vE1WlPXSV2qovXWU5sQPWjJ3ZDj+K+r/vHDuBQkoppdMm7QnlfOf77rvvDj8sI06jQYSyHkKkc3p+hlC3i1C/301JJ0m6/TRByemXKI4kmTDwNEpbbBc5A9OUiKK2EZOCiXKTC7K4DyekZVXrCezpmAuqmYwGD49xlBMNt1mmo8Fy48hdjQVJmIDw4Vjx1GXaF2QVeAuIWnceZQPw8mcAmcP1SlOHpRtHbG6ZpAzSZUQYFkcTIimxSi9qi2aEXkuxMoy5tHBb5Jznhj/B1d0T55cxKCtl/qz+xIEjb/YYDBS/rNHXrDUQHKCi53jl/+T8yaY/ZesBnWcgl7KMFMIOD8vZeW/OE5fTF3idW66gxVHX0U8SEVhJlSgm8rtvUVQjvG9Qlj+5eEVghQFiWe6a57oRWpPdjtXspmL+kssSVzgUKiWi/iLWap4U1vGyjDKKM84ExVwKLl0mqwsnFSbYBDLgCclzLkc412rKy1uhlkl7JOCjnQk1c1zwkWyT1FXeBhGR9iXYL0rzPdHcsXAF10Bw7BKOITTkwybVPLd4xumI2VX2yosqOyPiZ9N5UFc9Q2V50XMpQPyrcBV7ogNXuGyLc/A5vwLeKQu0uI6Xs5ee7Zy90405821dU8f2ajh4KVy6vrRKycR7g6uCr50yW8niNbxhM/jeS5+jUvPRtsM5et92qIfnXbOzPRROJB+YiU+UftOsvSVZz8Qbuu3t/M/od1Y6gO5gzQwQaNZ020EIbWu3E3vzYQL+Ji0blZXvC7GKvCLz1k2NsRF4EDCvcwT19o6m3t4fUW9FfOPWr/g/8tL/HIF/dPWe7372oJUSUiUpd4jWFWwssQX6UUAwVZB4W80NHgc+19bz74u9MbipoOrRtm6rXiZHFDf6v5z31+5eO3i3CHrJqt/+upV259jIFP4WTKGJox/hVBA+2ZbwMJgP0+2dS/viRbEH5BfB2yUEtZafGw8J9M8/JP7ORQuAuIBuY0+6UYUuWZmCagpTHoCMjL/r4LX8+BsChK33NA8AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2deae6c7e41343107f4467a016da7fe0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <generation_source/>
+        <order>21</order>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:51:20</sys_created_on>
+        <sys_id>cc2afa07e49343107f4467a016da7fa7</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:19:51</sys_updated_on>
+        <ui_id>df574a9c-8b17-472c-9016-f31d5b07dc6d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V32/aMBD+V1CeIcqvQuBtGkLaw1qpm/rSdZETX6g1x8lsh8Ki/O87Jw6wrlSoYpomjSd8vrvv+87fKfeNw6izcCKgnj/3p1noh2HgeUEc+ek0TP2AhgTAd8aOIAVgpoSslBTPG8JrE2iaWUpnQRCnkziek0mE1ZN4HsWTMA3yKAiiWUBjl2ko2hbrKFMVJ7s7W46R7JFxKkE4i/uHsVMRiUgapLNonl3pXQUJJylwLFyWWV2A0KMPS+xxroqh+naQ8VyWwcAztd0TZoJ4Zfj43tiBrQZBAeFywhWMnYIISnQpd85CyxoDEgi9EXy3z3hkQvdKC7JV7Af2jzyTlwNKy+wU9sfETmgYTskyuKk0K0Uf0STlw+RKXhfiupdgZgs5qbk+mm2tsB9UhrIh0TPMPz2WT7cD3oqJTp1ly8uM8P2JaC1ZWmtQ5jmAQzeUglQVE+ukkuWGdcVIpXDXHA9uzssnxFRsLVySGd4uDoi4K4wvu/AdkcyI+IhtsLjtxCffa4Pby7CEk05zJzjpHgpTVSZZpd9h4w1Ymu3Y2tgLXjUAHN67c686srHiJJFMfftSe15Im6ZTsbFE3eG2bb+av7DFBxLEaDudf5T0kvH/PODb9uozFNhGw6gnOj57skODFQNO1QujtqulLUCysQD77brYevlTr/v9X7LLLdkQRIrtfuHSq9dskc0PLjjqf1i6baJEljChaknMo3hJxgkrfl+W9zb8Rksb7NF1j30u71+KT+gYHH0cs26+upiZ479kY8voH/PxqU/Ew0++kFsR6wgAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cc2afa07e49343107f4467a016da7fa7"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=8bf9ea47e41343107f4467a016da7f85^sys_idNOT INfb9bea0be41343107f4467a016da7f10,072c2e4be41343107f4467a016da7fac,e73eaa4fe41343107f4467a016da7f2b,b45be20be41343107f4467a016da7f4a,27bd2e0fe41343107f4467a016da7fa8,f89e268fe41343107f4467a016da7f80,c553b2c7e45343107f4467a016da7f23,8d1fae8fe41343107f4467a016da7f74,99927e47e45343107f4467a016da7f36,90d23687e45343107f4467a016da7fc2,35483643e49343107f4467a016da7f8d,51583643e49343107f4467a016da7fb6,e7bd3ecbe49343107f4467a016da7f4f,b535fe8be45343107f4467a016da7fa6,30a5facbe45343107f4467a016da7fe9,7da6328fe45343107f4467a016da7f23,82e6ba8fe45343107f4467a016da7f02,ea08ba03e49343107f4467a016da7fba,36283243e49343107f4467a016da7f7c"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">779bea0be41343107f4467a016da7f10</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk_points,claim_age_cutoff_date,approval_cutoff_date</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:47:57</sys_created_on>
+        <sys_id>fb9bea0be41343107f4467a016da7f10</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>1e5f5b94-af53-4f9f-894e-db80cb2fa14b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y207bQBD9lchPrRSnvmxiB54iIiokWiqgvBRkjXfHyYqNbew1NEX5987aTkghFIR6QSJv3pnd2TNnz1FGubWySueVLk+zUVnKSWrtfLvoWjI1Mfq+tVKYobVjlQqiQpaXUZ7JlFJd6xpUZTIOfQtZ5grmZ2shPpVKFNgWzKGgOhoLa+f2XkrPc4wUxKjo5EGqcUK7CIKgpRvwGDwWI3N95rtOkDA2CMBxBwKCZMhp3/LkyeGoc0wAO1+WAB9Fbm6khFzdlRXCIGNdC79rTAXS3QmoErvWDFIBOivmq0iBII5SdReYUiEqZ5nN30v5g2oP+o7jmK0JUp8cm/RqGbV8NWE+zSTHo1zLLG0iGmLVnuGZqmbp56YVwzQmUCm9ZJoiVUn1MDewDY4WVHIyzW6Olxfuy7TusE2qjINarUDrQsaVxtI8TiVP79PThA4fPBEqnNGd0QzyXKaTKC+ya1nfQ7BnvYmiRS9R2Q3hM9rqATc99ohQ6O1TfFyHz6CQpuFPVKa972sqryo8MBLogx8LF9D2UHCbJWHfHkLIbI8LRJcxlkDfWtTkRleVaauhqSUkajilDSUvZK5HBOEa294X3ZW+uQI5i2CCEa90liQRgcQ1lT8U+Ys1PqbKH07lDJcq9wPB0eOPqJzhmsr3DMzOaIKdvRpmZ9zAfKKLVvH1i9SxSDf3t8rvb5W/pvyHNP3qgPUH/Dce4L7jDERgIwaJzXzft4F7se2GIoyHw2Hf99gLPKCLCpexWrMb1UOJ3x0jhxSdZv955Ti+SPGm89G0bWgyLL17v3ueNjt6IMQY5uWheYY6Z/dNtkBdFWlbZtdaLNacSYwQp6D+hzHDoet7ToCsv8GYYbhmzFGLcrMvH+nhKVt6W1u+ZlsGYZwMYhjagn6HbDZkoQ0YcNuNyZeOw8IQnT9gy43i+cuu9Da78sL4rqGkmQ6fO6Vtp8g3ato3MkU+d47bTpvbafO1/6y9zWnzuQPfdirdTqWv2r5vcioVyGVJVJ0aXg6W/16axJzELvl66CYrLg3Jd7HFT1U5LooHFQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8f2c2e4be41343107f4467a016da7fab</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:50:22</sys_created_on>
+        <sys_id>072c2e4be41343107f4467a016da7fac</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>dcd3e5ae-2136-48b8-b109-303036e3edd9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW8TMRD9K8jnZLUfSbPJrQJVQgIq0aoXqKxZezax8K4X25s0rPLfGe9HWtEiEEKcuMVvxjNv3jxnO2Za37Te3ZpL59S2ZptP9zOm6oDR747VUCHbMGFqqbwyNZuxPeg2YF23KuQqTfNinudrmC/iOJ3n60U+z4q0XKTpYpXKPFIeq8hiY6xHySV4PJ0+t3Gcia4rtTnwPVgFhcZIaFAVhy1y0XpTlmMytZTKNRqOd/++s9gpLS2OwjRgSQ+Plm26H0L+2CDXUKAmgjfeqnpL15Wk0xqW5TKJlyJLL7KUuOaLpLjIiiSVGeDigvKmi6+f6PyC9KEJQW4qb6wMXNJ4xvDBYy2R+pWgHc5YBTVNYeyRbbxtCbAI8rrWx3PGTtWeqrGQ++DUNwyV4jhklkiDCRyi5yMf9zDAYmeUwOum59YjPog5Bo1uq/rDMELYIJbQaj9tkJDWUT1sAulAY+RU3uzM4ePU8ErV/YBjUBsB+nwCTzIUrUcXtoEaKyrEK2gaEoc31uxVf5m4VNFW0yHqty4xOD0CEYhHpBFEV4S/6eG70RLvqQxdpg067oRVzTRb35ydelX41zbwGeYbJ+GDGJQwXLukNnscSZ9mz18U74HHZ/Xc7n/JhmUMZbIWycs2hOwlG7561yPPzTix/okjk184ckR+y5LL5X9HPnVkoFmAU4L3/9NULrzvP7bkfbDe0MINHpIolCMmtwF7O30LQuBIW1fiKXQw9kuY4RE7fQd7NXLXVQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">633eaa4fe41343107f4467a016da7f2b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:59:25</sys_created_on>
+        <sys_id>e73eaa4fe41343107f4467a016da7f2b</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>3bfdc9b5-4be0-4d9e-85e7-f1d36edca3dc</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTY/TMBD9K8jnNkqctE17W4FWQgJWYld7gVXk2JPWwrGD7bRbqv53xvnoVrQIhPbILX6ej/dmnnMgpvVN692DuXFOrjVZfXmaEKkDht8HolkNZEW40UJ6aTSZkC1TbcAOh0UpFpTm5TTPl2yaxTGd5sssn6YlrTJKswUVeSQ91BE3daPAgwbnjsevbRynPIljrCakaxTbP75qUb6RSlgY5DTMogoPlqwOv1z5fQOFYiUo7H3vrdRrTJcCT0s2q2ZJPOMpnacUaeRZUs7TMqEiZZDNMW5MfHs2nSsDC00QcmN5Y0XgQuMJgWekLwD7VUw5mJCaacG8sXuy8rZFwAITd1rtTxEbqT1WIyH22ckfECrFcYisAIVx6G9Px2IYcQ/zjZEc7pqOW4d4VqohhxvV1vpTLyEsByrWKj8uB5HWYT1oAulAY+BU3W/M7vPY8FbqTuBwqQxn6nRiHsdQth5c2AYoqLFQUbOmweEUjTVb2SUjlzpaKzxElTI7bBr8GTEeiEc4IxbdIv6ugx+ZlUHFRyyDybhBVzhuZTNq65qTYzeV4nsb+PT6BiVFPwwM6NNusM0WBtLHyeU7KDrg5TFcOvmVbFjFrEqWPLluQ5Zes+GbDx1yacaR9W8cmfzBkQPyV5aczf478tyRgWbJnORF93fFcuF9/7Mln4L1+hau95AALh0yeQjY+/EPHi72uHXJz6Gdsd+Chhfs+BP4Gz3UCwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f45be20be41343107f4467a016da7f49</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:46:39</sys_created_on>
+        <sys_id>b45be20be41343107f4467a016da7f4a</sys_id>
+        <sys_mod_count>13</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51SwW7bMAz9F50TQ7bTZM6twFCgh61AV/QyFAYt0YkwWdIkOaln+N9HxU469LiTzUfy8T2RI7N9dH0ML/Y+BHUwbP/zbcWUSRj9j8xAh2zPVMQusBU7ge5TPI5it8mbLRfrSubFesPvxBqqu3bNqx3uqk2Zb+Uue0ZhvQzTRK1SBadheP1/BnFUWnpcRDrwpC2iZ/vxUyoODmsNDWoatDBQv5IU5pVsq5xXoiy2ZcF58SWpKJu8kCWg3FLdtfNxMf3pDRI7hf7GS5+kouArhu8RjUQa1IIOuGIdGAnR+oHto+8J8AjyyejhVnFUJhIdS7XvQf0h7pzzVNgiORI4J29hvTzkDIujVQKfXFTWzEiERi89wuq+M99n+WkF2EKv43UFhPSB+NAlzUnFIqn9cbTn5+vAB2Uu/paktgL0LYIYvWr6iCGtATV2RFR34Jwyh9p5e1KXZtLSZQdNQdZqe6ah6dwyEEl4Rk8E2QPhXy/wK3iVXHwjGmqeLu7r332aO/tYFNezaSoIwisX74nuhIu46S3d68wU5sOQKFSggS8Je7xeeUoMtGQl/oXO1v9KUj+w6S/xQUT3LwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">afbd2e0fe41343107f4467a016da7fa7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk_points</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>5</order>
+        <outputs_assigned/>
+        <parent_ui_id>dcd3e5ae-2136-48b8-b109-303036e3edd9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:57:13</sys_created_on>
+        <sys_id>27bd2e0fe41343107f4467a016da7fa8</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>3dca156d-917f-4889-ac1a-7a4a44f3df24</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/aQBD9K8jXgmXAQEJOSFUkpLSpEppLE1nj3TGsst519gNCEf+9s9iGiKpVL71x876ZnXnv7Yy8i7R3lXd2oWfWiqWKpj9eupFQAaPvXaSgxGgaWQmZEfY1q7RQFOpGa5A+ROiTC1tJ2D6dELYSkhtsylVgqIpDE013ZyG3rTCTkKOki3PlcElZRIDTsT9hOQzSHNP+MB32k0mRpuMJJP0xh0lxzSivvfl4N+s8EL3Ot5beH3mHjhQQx17a8MAs7Ub47lBxpN4FSIvdqATFwWmzPSIGgd8reQJWVKjWXMK7FT+p9niUJElILZB0ssaS4zFr7Gqd0oLhfeWEVjXiIJetjVr6Un2tpQSjsQAv3QejvaV6WAXagUdDqnhc6c1D2/BWqIPCJig1A3k8gXNG5N6hDY/jxeLcnhq6++2JUGJJPbMSqkqoZVYZvRaHPkS7jJeSDnEh9Yb4hcmKgQWNMRkK8S3hnw/wExgRBH+hMk2/70q8eZyHERjBMOd9wN4AOeulxdWodw1XaW/AOGI/TdMCRtH+YG725oOs2qbGkKz2lBIsM6JyM6KwJnnOeGyxIPt8SgL0lws0+6ZjmTb47JNkyAueHVQd1FIsPqt386wMOm9UfenT4Cba7/cvYYdq8fWq/evQX1byspKXlfxPK8mRCUumLIID8/Y/GAJbml/BPkIbbV5DgxO2/wVRlXEGUQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">749e268fe41343107f4467a016da7f80</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk_points</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>8</order>
+        <outputs_assigned/>
+        <parent_ui_id>3bfdc9b5-4be0-4d9e-85e7-f1d36edca3dc</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:00:52</sys_created_on>
+        <sys_id>f89e268fe41343107f4467a016da7f80</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>6b012a34-78b9-48a4-b6b0-6c37d169771e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW8aMRD9K2ivBbQLCyTkhFRFQkqbKqG5NNFqsGfBitfe+ANCEf+94/2AiKpVL71xW78Zz7z3PKPdR9q70ju70DNrxUpF0x8v3UiogNH3PlJQYDSNrITMCPualVooCnWjDUgfIvTJhS0l7J5OCFsLyQ025UowVMWhiab7s5DblZhJWKKki3PlcEVZRIDTMZmwJQzSJabJMB0m8SRP0/EE4mTMYZJfM8prbz7ezToPRK/zraX3R96hIwXEsZc2PDBLuxG+O1QcqXcO0mI3KkBxcNrsjohB4PdKnoA1Fao1F/BuxU+qPR7FcRxScySdrLHkeMwau1qntGB4XzqhVY04WMrWRi19ob7WUoLRmIOX7oPR3lI9LAPtwKMhlT+u9fahbXgrVKWwCUrNQB5P4JwRS+/QhsfxYnFuTw3d/fZEKLGgnlkBZSnUKiuN3oiqD9Eu+itJh34u9Zb4hcnqAwsa+2Qo9G8J/1zBT2BEEPyFyjT9vivx5nEeRmAEwyVPAHsD5KyX5lej3jVcpb0B44hJmqY5jKJDZW725oOs2qbGkKz2lBIsM6J0M6KwIXnOeGyxIPt8SgL0lws0+6ZjmTb47ON4yHOeVaoqtRTrn9W7eVYGnTeqvvQpuYkOh8NL2KFafL1q/zr0l5W8rORlJf/TSnJkwpIpi+DAvP0PhsCO5lewj9BWm9fQ4IQdfgFJHU6GUQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0153b2c7e45343107f4467a016da7f23</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk_points,sla_explanation</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <parent_ui_id>6de76077-4f38-480e-9dd3-7fa72d9b88d4</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:21:38</sys_created_on>
+        <sys_id>c553b2c7e45343107f4467a016da7f23</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>9b7b4dd7-5358-463c-bbe2-47f29197d233</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1XTU/bQBD9K5avxFGcOIkDJ6QWFYmWCiiXBllj7zjZslmb3XVCCvnvnfVHElKoOEDVSrl5Z2Zn3rydp5Ef3KwweWH0VXasNZ9I9/D7Tcvl0tro+8GVMEP30NUCIsX1bZRnXJKr5c5BFNZDn4zrXMDyemNJplwwhXW6HBRlMajcw4cdl1nmGAmIUdDFU2lwQlEEgNHRHyYxdIMYA78X9PzOMA2CwRA6/oDBMB0lFNfcvDw7di4InvO1gfcibluRHHxdK1PMIgtaLt4blAypdgpCY8udgWRgMrVcWxQCO5diY5hSoqrnGdxr/pNyD/qdTseGpkh9JjUl62NU09UwlfEEz3PDM1lZDMSioTETxUx+qVqxRGMKhTBbRBea8mFuYVscNaj0cpotLpqCJ1yWHdZOkSUg1icwRvG4MKjt4xT8apeeynT22xOhwBnVjGaQ51xOolxlc17WIdiz9kTQoZ2KbEH47GS1IbE9tolQaJ+Q/UNpvgbFbcOfKU1d75vkdwWe2hHoQy9mPqDXRZZ4QRr2vRGEgddNGKIfBEEKfXdVkhvdFbatiqaakKjilAJ0onhujgnCnNozqsDGZtvenRJr+sMFmn3l6CRTOC46nR5LWVR2VXZLvvZOvqOxVGgKJatLB90jd7VatZ6IC+9pJiSUY/Au4rqkd5aTRlvpwGdDCElbo2e0BfGOtj4+Qfci7FpbuilVS8t/M2mF/7+y1uQ8Fdb6ef6KrmAQjAZJEnvDbuh7QdhlHvQHodcbwRDDbi9kEL6RrrYn5DW6ovhKVc6zstpK5zw+OmN37G7kRc6Dset84pOpkyoomGNV6HDtaMOFcMA4wH4UmtTiKJxzXFACq8UbK7mKsGrtvXYB7dfjfj3u1+M7rcfXbqr9Gt2v0f0a/TfWKMOEa8p6ZVk7bf4jrWNJ886TbdMiU7cW1ca2+gVV5g2HkQ4AAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">091fae8fe41343107f4467a016da7f74</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:03:03</sys_created_on>
+        <sys_id>8d1fae8fe41343107f4467a016da7f74</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>f6396b9f-f6b0-4904-a9ed-56db4d8d2b44</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy47TMBT9FeR1G+XVNu1uBBoJCRiJGc0GBsuxb1oLJw62006J+u9c59FWtAg0YoXYxee+zvE9VlqiG1c3zj7oG2vluiKrT08TIiuP4XdLKlYCWRGuKyGd1BWZkC1TjcfadpGLRRxn+TTLlmyahmE8zZZpNk3yuEjjOF3EIgukgzJgdW00FlLrmGvs4fC5CcNE1IBtq/WXF7UaiqmVFYehI2/bQukd3TIjWa7glM0bp4uCCuYwF1UIaWvF9o//hBi+kUoYGNZXM4Nbc2DIqv0p5PY1UMVyUKj53hkcieVS4GnJZsUsCmc8iedJjJyzNMrnSR7FImGQzjFvLHx95oYrBvFDELJje22E5xKHEwLPDoUCziuYsjAhJatQhTZ7snKmQcAAE3eV2h8zNrJy2I343Gcrv4PvFIY+swAUxqGPHo90WG0P842WHO7qjluHOH+XQ1Crpqw+9BK8KaBgjXKjKRBpLPYDvx3wNAZOxf1G7z6OA29l1Qkcgkpzpo4n5vAa8saB9dsABSU2oiWu0q/b71N2xcilDNYKD0G3dAH+PQaMe+IB3hELbhF/08GPgyPeYxssxg1aarmR9aitG04O3a3Qb43n0+sblND+MjChL7vBMVsYSB8ml++edsDp8V++oL9kwyJkRbTk0XUbsuSaDV+965BLM46sf+HI6DeOHJA/suRs9t+R5470NHNmJafd3wTb+ff9Yks+eev1I2zvIQFcWmTy4LG34x/LB/a4dcnPoZ02X72GE3b4AYjDERD7BgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d1927e47e45343107f4467a016da7f36</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk_points,sla_explanation</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <parent_ui_id>f6396b9f-f6b0-4904-a9ed-56db4d8d2b44</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:18:22</sys_created_on>
+        <sys_id>99927e47e45343107f4467a016da7f36</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>a0470bf7-732f-43f0-b5fc-65a68c37e67b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1XUU/bMBD+K1FeaaomTdsUniptSEhsTMB4WVF0iS+theME2wE66H/fuUna0g3EA0yb1Lf47nz33ef7dMqjW1SmrIy+LCZa85l0D39cd1wurY2+H10JObqHrhYQK65v4rLgklwd9w5EZT30ybguBSyuNpZ0zgVT2KQrQVEWg8o9fNxxmUWJsYAEBV08kQZnFEUAGB39UZpAECYY+v2w7/dGWRgOR9DzhwxG2TiluPbmxenEOSd4zrcW3ou4bUVy8HWtQjGLLOy4+GBQMqTaGQiNHTcHycAUarG2KAR2JsXGMKdEdc85PGj+k3IPB71ez4ZmSH2mDSXrY9zQ1TJV8BTPSsMLWVsMJKKlsRBVLr/WrViiMYNKmC2iK035sLSwLY4GVHYxL+7P24LHXK46bJyiSEGsT2CM4kllUNvHqfjlLj216fS3J0KBOdWMcyhLLmdxqYo7vqpDsPPuTNChm4ninvDZyepCanvsEqHQPSb7p5X5ChS3DX+hNE2975LfVnhiR2AA/YT5gF6ALPXCLBp4Y4hCL0gZoh+GYQYDd7kiN76tbFs1TQ0hcc0pBehU8dJMCMIdtWdUha3Ntr07Jdb0ygWafeXotFA4rXq9PstYvOpq1S35ujv5jqZSoamUrC8dBEfucrnsPBMXPtBMSFiNwYeI64LeWc5abWVDn40gIm2N/6AtSHa09fkZuhdhN9rSbalGWv67SSv6/5W1Jue5sNbP81d0BcNwPEzTxBsFke+FUcA8GAwjrz+GEUZBP2IQvZOutifkLbqi+FdUtZXNeXpypu7U3aiLnAdT15mUljMQzhy0kyBKx8ImLp2sUE5OCnTMHKQTOAwWmhJYNV5b0dWU1YvvrStovyD3C3K/ID9oQb51V+0X6X6R7hfpv7JIGaZcU+JLy9tJ+y9pHQuaeJ5um+4LdWOBbWzLXxUjPn+VDgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">d8d23687e45343107f4467a016da7fc1</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>f6396b9f-f6b0-4904-a9ed-56db4d8d2b44</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:19:24</sys_created_on>
+        <sys_id>90d23687e45343107f4467a016da7fc2</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>6de76077-4f38-480e-9dd3-7fa72d9b88d4</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTY/aMBD9K5XPEIUE2MBt1WqlSm1X6q720m6jiT0hLk6c2g4sRfz3jvPBokLVD/XQQ2/4eT7em3kme6YbVzfO3utra+WqYssPjyMmK4/R7z2roES2ZFxXQjqpKzZiG1CNx/b7q0xcRVGSjZNkAeNpGEbjZDFNxnEW5dMoml5FIgmkwzLIDTQiNdKuD4ePTRjGopCr4tPvlOAF8nWtZeWGEiA+N9ahSQ1uJG6JmpC2VrB7+HcZ8kIqYbAfdA2G5ksBbLn/7srtakwVZKhIyJ0zslpRuhR0WsAsn03CGY+jeRwRoWQ6yeZxNolEDDidU9yQ+PJkbxdW6ZsQZIfy2gjPJQpHDJ8cVgKpXw7K4oiVUAlw2uzY0pmGAIMgbiu1O0YUpJyqMR/7ZOVX9JXC0EfmSMI4drfHY9rvq4N5oSXH27rl1iIOMtXncK2asnrXSfCbxhwa5YZNE9JYqoe1J+1p9Jzyu0Jv3w8Nb2TVCuwvleagjidwNIascWj9NlBhSYXSEuqahpPWRm9km0xcymCl6BDkSm+pqX85AXBPPKAZQXBD+KsWfgAjvYq3VIaSaYM2tdzIetDWNmeHdirpl8bz6fT1StJuGBTQpV1Tmw32pA+j8xeatsDzMz1/Fn/JhnkI+WTBJ5dtCPElG7540yLnZhxY/8CRk584skd+yZKz2X9HnjrS08zASp62//tUzr/vP7bko7de18J2HhLIpSUm9x57PXxb/MWOti75KbTVZu01PGOHbxXX4kGlBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7d483643e49343107f4467a016da7f8c</block>
+        <comment/>
+        <connected_to>d9dc875b-2a1d-488b-8ea9-2c743423bc30</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>19</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:43:16</sys_created_on>
+        <sys_id>35483643e49343107f4467a016da7f8d</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:45</sys_updated_on>
+        <ui_id>07f76a14-06fb-4afc-9d72-114f2ae4c280</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">99583643e49343107f4467a016da7fb5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>20</order>
+        <outputs_assigned/>
+        <parent_ui_id>07f76a14-06fb-4afc-9d72-114f2ae4c280</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:43:30</sys_created_on>
+        <sys_id>51583643e49343107f4467a016da7fb6</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:45</sys_updated_on>
+        <ui_id>20f4d89e-66a2-4c55-8f54-15ff0e90ca1d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4POiWHDjr3kFmAoUCBtgTbrZSgMWqYTobLkSnLSLMh/H2U56ZZddh56Mx+/Hh8pH5nuXdc7u9ZLa8VGscWPlwkTymP0fWQKWmQLZiWURthXNmE7kL2HVnpPVi1sJ+Hw/AfIt0LWBsdqHRgq4tCwxfHK5Q4dlhIqlJT75IxQG0oXNVnIi6IC3mA2S7M0iYsmy/IC4iSvoWgQKO6SuFp+eQzk/qbrW3jkXFyb2jNJJwzfHaoaqVkD0uKEtaBqcNocLohBqB+U/AC2QjmqxnzwuxU/qXQ+i+PYhzZIc3EM7otZjgoFmG+14PjQOaFVQBxUcszhWvatug8jeG2xgV66s7aE9JbqYedpex4jqeZpq/eP54Y3Qg0Tjk6pOciLBY50qHqH1i+jF+srdQKyut4ISmypY9lC1xFSdkbvxNCFSLfRRpIRNVLviZ0/owi4nzAiOSG6IfzbAD+DEX7cOypDyb7ddyXeerwdNp6k85xn2TQBmE+zDLJp1czm0/prQytPcp7OU3YapC3fej9UEGmUowyKUoDlRnRuSRR2OE5+evGHG7qHw/7XI/t8AJ8P4D95ADVyYYnV2lO4Pf/jveNAZyP479Bem1c/zwd2+gXNcxp3LQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">bda00743e4d343107f4467a016da7fa4</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_explanation</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id>dcd3e5ae-2136-48b8-b109-303036e3edd9</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-18 00:07:08</sys_created_on>
+        <sys_id>e7bd3ecbe49343107f4467a016da7f4f</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>a47cf160-7e0f-44a2-836f-05ee36927638</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VyW7bMBD9FYHX2oa8xJadk9E2QIC0ARo3lzoQRuLIJkqRChcvNfzvGUpeUgMteuvFN/HN9t4jB9ox7V3lnZ3pqbViodjkx0uLCRUw+t4xBSWyCbMSUtxUEhQ4oRVrsRVIHyL0yYWlyPb5jORLIbnBQ7sKDHVxaNhkdxFy2wpTCRlKKnxyRqgFlQtOp2LY5SNIMhyM+4N+Nx4Vg8FwBHF3yGFUQEZ5p8KHafT5N3Z/pB0GhsBxlDY88Oq2GG4cKo40ugBpscVKUBycNtsTYhD4o5JnYCmUaxSXsLHiF7VO4jgOmQWSyPzgx+mYHrw62qRFjo9Vza1GHGTy6KGWvlRfGyHBZSzAS/fOZW+pH1aBdaBx4FQ8LfX623HgnVC1wENQ6hzk6QSObMi8QxtuxovZhTkN8nB5PSixpIlpCVVFSFoZvRL1FCJddhaSDp1C6jWxC4+qA3lQ2CE3oXNH+KcafgYjgtwv1IaKw7jvSrx6vA/XD8PBeJjnWXvUS7rtQdLjbbgZJu3+GEaY9PoJh4Tta2vTVx9ENSYd7EgbRynB5kZUbkoUViTOGY9HLIi+fCEB+ksBPXsTUf7cx3GfFzytNdVaKdK56HY7VwadNyqUfIjmLPooQZTREmyUIapIE9uo0CYqtcHILUFFNxGHrZ2zW7bf71/CnjUuNev4r5txXdvr2l7X9j+uLcdcWOo1C1bdH/+nIbClRy7y99Bam5+ByxnbvwG8rWx9mQcAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">fd35fe8be45343107f4467a016da7fa5</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>13</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:29:53</sys_created_on>
+        <sys_id>b535fe8be45343107f4467a016da7fa6</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>0e3440b5-febb-4408-89e0-8c7941c057f8</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTW/bMAz9K4POieHYSePkVmwrUGBdh6UoUGydQUt0o1W2PElOmgX+76P8kQZrh31ghx12i57Ix0fyKd4zXbuqdvZKn1or70q2/HA7YrL0GP3esxIKZEvGdSmkk7pkI7YBVXtsv59nYh5FSTZOkgWMp2EYjZPFNBnHWZRPo2g6j0QSSIdFAC07ihTE59o6NE1zvnp98e7q5tPv0PA18vtKy9I1zcc6DGMx8KUGNxK3JE9IWynYXf/bKvlaKmGwH3gFhuZMAWy5/+7K7SpMFWSoqJmVM7K8o3Qp6LSAWT6bhDMeRydxRIKS6SQ7ibNJJGLA6QnFDYkvj/b3zEp9EYLsQK+N8FqicMTwwWEpkOrloCyOWAGlAKfNji2dqQkwCOKyVLtDxJo6JzbmYx+s/IqeKQx9ZI7UGMfu9nBM+511MF9ryfGyarW1iINM9Tlcq7oo33Yt+G1jDrVyw7YJqS3xYeVFexm9pny11tv3Q8EzWbYN9pdKc1CHEzgaQ1Y7tH4bqLAgorSAqqLhpJXRG9kmk5YiuFN0CHKlt1TUuycA7oUHNCMIzgh/1cLXYKTv4oJoKJk2aFPLjayG3trirGmnkn6pvZ6uv76TtBsGBXRpp1Rmg73oZvT0paYt8Phcnz6Nv2TDPIR8suCT520I8XM2fPGmRZ6acVD9A0dOfuLIHvklS85m/x157EgvMwMredr+/xOdf99/bMlbb72uhO08JJBLS0quPHY+fGP8xY62LvkxtNXm3vfwiDXfAO3ypfOtBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">78a5facbe45343107f4467a016da7fe8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk_points,sla_explanation</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>14</order>
+        <outputs_assigned/>
+        <parent_ui_id>0e3440b5-febb-4408-89e0-8c7941c057f8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:31:43</sys_created_on>
+        <sys_id>30a5facbe45343107f4467a016da7fe9</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>ab6b2c81-724f-4f0e-83a8-2f0562d01640</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1XTU/bQBD9K5avxFGcOIkDJ6QWCYlCBZRLg6yxdxy2bHbN7pqPQv57Z/2RhBQqDtCqUm7ZN+uZN2/naZRHX5W2KK05V/vG8Jn0d79fdnwuHUa/H30Jc/R3fSMg0dxcJ4XikkId/xZE6SL0k3FTCHi4WCHZFRdMY5OuAE1ZLGp/93EjZB8KTASkKOjDQ2lxRreIAKNjOM5S6EcpRuEgGoS9cR5FozH0whGDcT7J6F775dnRvndK9LyvLb1XebuKFODLWkozxyzq+HhvUTKk2jkIgx1/DpKBVfphiWgEdiLFCriiRHXPc7g3/CflHg17vZ67miP1mTWSLI9JI1erlOIZnhSWK1kjFlLRyqhEOZfHdStOaMyhFHZN6NJQPiwcbcejIZWfXam707bgAZdVh01QqAzE8gTWap6WFo17nJKfb8pTQ0e/PREKnFPNZA5FweUsKbS65VUdoj3vzgQdurlQd8TPTVYXMtdjlwSF7gHhnyr4AjR3DX+hNE29b5LflHjoRmAIg5SFgEEfWRZEeTwMJhBHQT9jiGEURTkM/UUlbnJTurZqmRpBklpTumAyzQu7TxRuqT2rS2wx1/bmlDjoDx/Q7GvPZErjtOz1BixnSdVV1S3Fuhv59qZSoy21rD/a6e/5i8Wi88xceE8zIaEagw8x1xm9s5y13spHIRtDTN6avOAtSDe89fkZu1dpN94ybanGWuG7WSv+/521FOe5sZbP81d8BaNoMsqyNBj34zCI4j4LYDiKg8EExhj3BzGD+J18tT4hb/EV3a9d5b1oq7V03tOTN/Wn/speFNwhyDtWHrAfpSFXeNx4UK02ZBSqnHfpDFbLUy+5t66b7TLcLsPtMvygZfjWvbRdmtuluV2a/2JpMsy4oRznTqPD9j+iCzzQdPNsHbpT+tpxWGGLX4u16uptDgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b5a6328fe45343107f4467a016da7f23</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>15</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:36:10</sys_created_on>
+        <sys_id>7da6328fe45343107f4467a016da7f23</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>d9dc875b-2a1d-488b-8ea9-2c743423bc30</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U32vbMBD+V4aeg7HjOqx5KxuFwbbCWvqyFXGWzo2oLHmSnDQL+d93ku00LBkbZY97Mb7vfn1399k7ZvvQ9cHf2Svv1aNhy68PM6ZMxOh9xwy0yJZMWCNVUNawGVuD7iO22zXabvganIJaY+Y1cKf8E++sMsHv99/6PC8xPWVFiVL5TsP2/rX5YqW0dDiS7MARt4COLXe/uMK2Q66hRk1tboNT5pHSlSTrEqqmKvJKlPNFOc/z+duLol6UdTGXJeDFguKmxHdHM59ZQ2xCkJ/KWycjl3k+Y/gc0Eikfg1ojzPWgpEQrNuyZXA9AQ5B3hi9PUSsaGSqxmLss1c/MFbK8xjZIA0mcPAeTD5uc4DFyiqBN13ilpAQdzo6re5b83kYId4BG+h1mO5ASO+pHnaRdKQxcmpuV3bzZWp4rUwacHRqK0AfLAi0hroP6OM1UGNLhXgLXUfL4Z2za5WSiUubPWoysnR8iVF1GYhIPKMdQXZN+PsE34/K+ERlKJku6LkXTnXTbKk526et8O995DPMN07Ch2VQwJB2RW3WOJLez07VzRPwIvFT0f4jGTY5NMWlKM7LEMpzMnzzMSGnYpxY/0aRxR8UOSJ/Jcmq+q/IY0VGmjV4JXj6Z1K5+H2/WpIPUXpDCz9oSKJQnpjcRezD9F+Oji1dXYljaGPdU5zhBdv/BJwY083hBQAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">cae6ba8fe45343107f4467a016da7f01</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>d9dc875b-2a1d-488b-8ea9-2c743423bc30</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:37:16</sys_created_on>
+        <sys_id>82e6ba8fe45343107f4467a016da7f02</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:44</sys_updated_on>
+        <ui_id>c637a38c-981f-4f90-9639-a53897302534</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTW/bMAz9K4POieHAjr3kFmAoWqBbgTbrZSgMWqZiobLkSnLSLMh/H2U7aZdddi56Mx+/Hh8pH5jpfNt5tzYr5+RGs+WvpwmTOmD0fWAaGmRL5hQUVrpnNmFbUF2AruWmJrOSrlWwf/wb5bVUlcWxXguWyni0bHm4cPl9i4WCEhUlP3gr9YbSZUUW8jwvgQtM50mazOJcpGmWQzzLKsgFAsWdE29XX+4Hev8SDi0CcipubBWYJBOGrx51hdRMgHI4YQ3oCryx+zNiEao7rd6AWmpP1VgIfnXyN5XO5nEch1CBNBfHwX02i1GiAea1kRzvWi+NHhAPpRpzuFFdo38MIwRxUUCn/ElcQjpH9bANtAOPkZR4qM3u/tTwSup+wtGpDAd1tsCTDmXn0YVldHJ9oc6A3F5uBBU21LFooG0JKVprtrLvQqSbaKPIiIQyO2IXDikCHiaMSE6Irgj/1sOPYGUY9zuVoeTQ7qeWLx3e9BufJYuMp+l0BrCYpimk01LMF9Pqq6CVzzKeLBJ27KUtXrow1CDSKEcxKEoBjlvZ+hVR2OI4+fEpnO7QfTjt/z2yzyfw+QQ+zBOokEtHrNaBws3pPx8cezobyd9DO2Ofwzxv2PEPNGxqVjEGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">2608ba03e49343107f4467a016da7fba</block>
+        <comment/>
+        <connected_to>d9dc875b-2a1d-488b-8ea9-2c743423bc30</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else If">666e5545c3e232002841b63b12d3ae99</logic_definition>
+        <order>17</order>
+        <outputs_assigned/>
+        <parent_ui_id>7bd7228b-889a-4002-8948-3b2f422472d8</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:42:13</sys_created_on>
+        <sys_id>ea08ba03e49343107f4467a016da7fba</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:45</sys_updated_on>
+        <ui_id>322168c7-8b50-4ce9-9221-3b8ce98ac249</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U32vbMBD+V4aeg7GdtWx5KxuFwbbCWvqyFXGWzomoLGmSnDQL+d93ku00LB0rfejTXozvu1/f3X32jtk+uj6GG3sRgloatvh+N2PKJIzed8xAh2zBhDVSRWUNm7E16D5hu12r7YavwStoNBZBA/cq3HNnlYlhv//Rl+Uc81PWlChVcBq2ty/NFyulpceRpANP3CJ6ttj94Ypbh1xDg5raXEevzJLSlSSrLaGt3otKzOvzeV2W9bu3VXM+b6pazgGhorgp8cPRzE+sITUhKEzlrZeJS13OGD5ENBKpXws64Ix1YCRE67dsEX1PgEeQV0ZvDxErGpmqsRT7ENQvTJXKMkW2SIMJHLwHk4/bHGCxskrglcvcMhLTTken1X1nvg4jpDtgC72O0x0I6QPVQ5dIJxojp/Z6ZTffpoaXyuQBR6e2AvTBgkhraPqIIV0DNXZUiHfgHC2HO2/XKicTl65YajKKfHyJSXUFiES8oB1BcUn4xwzfjsr4QmUomS4YeBBeuWm23Jzt81b4zz7xGeYbJ+HDMihgSLugNmscSe9np+rmGXiU+KloX0eG9VMyfPM5I6dinFj/RZHVPxQ5Is+S5NnZf0UeKzLRbCAowfM/k8ql7/vFkrxL0htahEFDEoUKxOQmYZ+m/3JybOnqShxDG+vv0wyP2P432JIEEuEFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">7e283243e49343107f4467a016da7f7b</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</flow>
+        <flow_variables_assigned>sla_risk</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>18</order>
+        <outputs_assigned/>
+        <parent_ui_id>322168c7-8b50-4ce9-9221-3b8ce98ac249</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:42:47</sys_created_on>
+        <sys_id>36283243e49343107f4467a016da7f7c</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:23:45</sys_updated_on>
+        <ui_id>dc093d85-edfa-4363-889d-bd3c216ee7da</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UTWvbQBD9K2XPtpCQLNW+GUogkDSQuLmUIEa7I3vJalfZDzuu8X/vrCU7xb30XHLTvPl682ZWB2aC74N3K7N0Tq41W/x8mTCpI0bfB6ahQ7ZgTkFtpXtlE7YFFSJ0j0KGjgAhXa9g/3yN841UwuJYswdLpTxatjhcufy+x1pBg4rSn7yVek3pUpCFvKoa4C0Ws7zIs7Rqi6KsIM1KAVWLQHGXxLvll8eB4t+kY4uInIsbKyKTfMLw3aMWSM1aUA4nrAMtwBu7vyAWQTxo9QFspPZUjcXgdyd/UelylqZpDG2R5uI4uC9mPYo0wHxjJMeH3kujB8RDo8YcblTo9PdhhCgvthCUP8tLSHBUD/tIO/IYSbVPG7N7PDe8kfo04ehUhoO6WOBJhyZ4dHEZQa6u1BmQu+uNoMKOOtYd9D0hdW/NVp66EOkuWSsyklaZHbGLx5QAjxMmJCckN4R/O8HPYGUc957KUHJs90PLt4C3p41n+bzkRTHNAObTooBi2rSz+VR8bWnlWcnzec6OJ2nrtxCHGkQa5agHRSnAcSt7vyQKWxwnP77E8x26D+f9r0f2+Qw+n8F/9QwEcumI1SpSuD3/76NjT2cj+Z/QztjXOM8HdvwNcoYIKDkGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=8bf9ea47e41343107f4467a016da7f85^sys_idNOT IN17cba24be41343107f4467a016da7f9c,37dce2cbe41343107f4467a016da7f4e,38913207e45343107f4467a016da7f88,ec77bacfe45343107f4467a016da7fea,f61d7a8be49343107f4467a016da7fab"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=5a3bd1ae-2edc-4f85-9a84-2cdee1444fa5</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_risk_points</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>SLA Risk Points</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</model>
+        <model_id>8bf9ea47e41343107f4467a016da7f85</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_8bf9ea47e41343107f4467a016da7f85</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:48:44</sys_created_on>
+        <sys_id>17cba24be41343107f4467a016da7f9c</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:19:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=glide_date_time,uiTypeLabel=Date/Time,uiUniqueId=5c3006d7-ee7f-4333-ac2b-18d8b9995324</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>claim_age_cutoff_date</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">glide_date_time</internal_type>
+        <label>Claim Age Cutoff Date</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</model>
+        <model_id>8bf9ea47e41343107f4467a016da7f85</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_8bf9ea47e41343107f4467a016da7f85</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 22:53:25</sys_created_on>
+        <sys_id>37dce2cbe41343107f4467a016da7f4e</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:19:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=glide_date_time,uiTypeLabel=Date/Time,uiUniqueId=78bf6ba9-d144-4948-ae7c-1b8d800488e0</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>approval_cutoff_date</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">glide_date_time</internal_type>
+        <label>Approval Cutoff Date</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</model>
+        <model_id>8bf9ea47e41343107f4467a016da7f85</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_8bf9ea47e41343107f4467a016da7f85</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:13:58</sys_created_on>
+        <sys_id>38913207e45343107f4467a016da7f88</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:19:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=e1396c44-1aa9-44a4-bf59-d8fda716c393</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_risk</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>SLA Risk</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</model>
+        <model_id>8bf9ea47e41343107f4467a016da7f85</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_8bf9ea47e41343107f4467a016da7f85</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-17 23:39:37</sys_created_on>
+        <sys_id>ec77bacfe45343107f4467a016da7fea</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:19:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=a6496ccb-7281-482d-a568-39a7e8238da8</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_explanation</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>SLA Explanation</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="SLA Risk Assessment">8bf9ea47e41343107f4467a016da7f85</model>
+        <model_id>8bf9ea47e41343107f4467a016da7f85</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_8bf9ea47e41343107f4467a016da7f85</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-18 00:04:21</sys_created_on>
+        <sys_id>f61d7a8be49343107f4467a016da7fab</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-18 00:19:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=8bf9ea47e41343107f4467a016da7f85"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=8bf9ea47e41343107f4467a016da7f85"/>
+</record_update>
