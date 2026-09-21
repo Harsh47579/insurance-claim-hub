@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config_element">
+    <sys_sg_view_config_element action="INSERT_OR_UPDATE">
+        <creation_method/>
+        <name>text4_element</name>
+        <sys_class_name>sys_sg_view_config_element</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-20 18:57:27</sys_created_on>
+        <sys_id>aca3d544986b03107f445f9c46b4a17a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>text4_element</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_sg_view_config_element_aca3d544986b03107f445f9c46b4a17a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-20 18:57:27</sys_updated_on>
+        <view_config display_value="My Claims card">02d15d40986b03107f445f9c46b4a161</view_config>
+        <view_template_slot display_value="text4">fbe59b26b7122010a17565efce11a90e</view_template_slot>
+    </sys_sg_view_config_element>
+</record_update>

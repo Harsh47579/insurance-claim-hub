@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_navigation_section_destination_screen">
+    <sys_sg_navigation_section_destination_screen action="INSERT_OR_UPDATE">
+        <applet display_value="Upload document form">59eb4acc98ef03107f445f9c46b4a119</applet>
+        <background_color/>
+        <background_color_variable/>
+        <foreground_color/>
+        <foreground_color_variable/>
+        <icon display_value="icon-due-in">83994f3c87813300e0ef0cf888cb0b18</icon>
+        <image/>
+        <name>Upload Document</name>
+        <sys_class_name>sys_sg_navigation_section_destination_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-20 22:48:55</sys_created_on>
+        <sys_id>8f988e4c98ef03107f445f9c46b4a136</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Upload Document</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_sg_navigation_section_destination_screen_8f988e4c98ef03107f445f9c46b4a136</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-20 23:03:16</sys_updated_on>
+    </sys_sg_navigation_section_destination_screen>
+</record_update>

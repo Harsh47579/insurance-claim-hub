@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_view_config">
+    <sys_sg_view_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <creation_method/>
+        <description>it s for nissing documents</description>
+        <name>Missing Documents card</name>
+        <scratchpad_script/>
+        <sys_class_name>sys_sg_view_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-20 22:28:28</sys_created_on>
+        <sys_id>27e34e0498ef03107f445f9c46b4a130</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Missing Documents card</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_sg_view_config_27e34e0498ef03107f445f9c46b4a130</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-20 22:28:28</sys_updated_on>
+        <table>x_snc_insurance_0_document</table>
+        <template display_value="Default template for reference list">538342c85b5e6010da168d8fa881c7b7</template>
+    </sys_sg_view_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=27e34e0498ef03107f445f9c46b4a130"/>
+</record_update>
