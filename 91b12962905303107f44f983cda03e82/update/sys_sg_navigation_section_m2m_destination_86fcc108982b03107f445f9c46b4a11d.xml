@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_navigation_section_m2m_destination">
+    <sys_sg_navigation_section_m2m_destination action="INSERT_OR_UPDATE">
+        <navigation_section display_value="Quick Actions">305d308498a703107f445f9c46b4a180</navigation_section>
+        <navigation_section_destination display_value="Report New Claim">42fcc108982b03107f445f9c46b4a119</navigation_section_destination>
+        <order/>
+        <sys_class_name>sys_sg_navigation_section_m2m_destination</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-20 18:28:20</sys_created_on>
+        <sys_id>86fcc108982b03107f445f9c46b4a11d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_sg_navigation_section_m2m_destination_86fcc108982b03107f445f9c46b4a11d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-20 18:28:20</sys_updated_on>
+    </sys_sg_navigation_section_m2m_destination>
+</record_update>
