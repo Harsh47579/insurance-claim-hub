@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container">
+    <sp_container action="DELETE">
+        <aria_label/>
+        <background_color/>
+        <background_image/>
+        <background_style>default</background_style>
+        <bootstrap_alt>false</bootstrap_alt>
+        <class_name/>
+        <container_class_name/>
+        <name>Insurance Claim Home - Container 1</name>
+        <order>1</order>
+        <semantic_tag/>
+        <sp_page display_value="insurance_claim_home">78e9bfdb606703107f443038648699dd</sp_page>
+        <subheader>false</subheader>
+        <sys_class_name>sp_container</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 09:24:05</sys_created_on>
+        <sys_id>b8e9ff1f606703107f443038648699be</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Insurance Claim Home - Container 1</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sp_container_b8e9ff1f606703107f443038648699be</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 09:24:05</sys_updated_on>
+        <title/>
+        <width>container</width>
+    </sp_container>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</application>
+        <file_path/>
+        <instance_id>35d18dc7c38fcf94a03197af05013126</instance_id>
+        <instance_name>ltm-hck-2876-0020</instance_name>
+        <name>sp_container_b8e9ff1f606703107f443038648699be</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><aria_label/><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>Insurance Claim Home - Container 1</name><order>1</order><semantic_tag/><sp_page display_value="insurance_claim_home">78e9bfdb606703107f443038648699dd</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-10-01 09:24:05</sys_created_on><sys_id>b8e9ff1f606703107f443038648699be</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Insurance Claim Home - Container 1</sys_name><sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package><sys_policy/><sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope><sys_update_name>sp_container_b8e9ff1f606703107f443038648699be</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-01 09:24:05</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+        <payload_hash>268362910</payload_hash>
+        <record_name>Insurance Claim Home - Container 1</record_name>
+        <reverted_from/>
+        <source>35f2b5e290d303107f44f983cda03e4e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 09:24:05</sys_created_on>
+        <sys_id>30e9ff1f606703107f443038648699c2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0f6c7361a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 09:24:05</sys_updated_on>
+        <type>Container</type>
+        <update_guid>f0e9ff1f91670310129a20bf4c74bbc1</update_guid>
+        <update_guid_history>f0e9ff1f91670310129a20bf4c74bbc1:268362910</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Insurance Claim Home - Container 1">bd2340ab60e703107f44303864869960</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 10:04:34</sys_created_on>
+        <sys_db_object display_value="" name="sp_container">sp_container</sys_db_object>
+        <sys_id>40e1d8a635094148ad3297a976760951</sys_id>
+        <sys_metadata>b8e9ff1f606703107f443038648699be</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Insurance Claim Home - Container 1</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_scope_delete display_value="">67a7396272c44b2e993ac450b69916a4</sys_scope_delete>
+        <sys_update_name>sp_container_b8e9ff1f606703107f443038648699be</sys_update_name>
+        <sys_update_version display_value="sp_container_b8e9ff1f606703107f443038648699be">30e9ff1f606703107f443038648699c2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 10:04:34</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

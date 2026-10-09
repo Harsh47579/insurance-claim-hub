@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="71456f4f246b03107f44137b8b4c492f" label="Claim Assistant QA" max_length="40" name="x_snc_insurance_0_claim_assistant_qa" type="collection">
+        <element label="Claim" mandatory="true" max_length="32" name="claim" reference="x_snc_insurance_0_claim" type="reference"/>
+        <element label="Question" max_length="200" name="question" type="string"/>
+        <element label="Question Key" max_length="50" name="question_key" type="string"/>
+        <element label="Sort Order" max_length="40" name="sort_order" type="integer"/>
+        <element label="Answer" max_length="1000" name="answer" type="string"/>
+        <index name="index">
+            <element name="claim"/>
+        </index>
+    </element>
+</database>

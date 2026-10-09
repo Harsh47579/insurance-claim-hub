@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_input_attribute">
+    <sys_sg_input_attribute action="DELETE">
+        <input display_value="Select Claim">500eeb5760e303107f443038648699cc</input>
+        <name>SourceFieldName</name>
+        <sys_class_name>sys_sg_input_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 08:34:10</sys_created_on>
+        <sys_id>2d7ea71760e303107f44303864869918</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SourceFieldName</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_sg_input_attribute_2d7ea71760e303107f44303864869918</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 08:34:10</sys_updated_on>
+        <translated_value/>
+        <value>claim_number</value>
+    </sys_sg_input_attribute>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</application>
+        <file_path/>
+        <instance_id>35d18dc7c38fcf94a03197af05013126</instance_id>
+        <instance_name>ltm-hck-2876-0020</instance_name>
+        <name>sys_sg_input_attribute_2d7ea71760e303107f44303864869918</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_input_attribute"><sys_sg_input_attribute action="INSERT_OR_UPDATE"><input display_value="Select Claim">500eeb5760e303107f443038648699cc</input><name>SourceFieldName</name><sys_class_name>sys_sg_input_attribute</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-10-01 08:34:10</sys_created_on><sys_id>2d7ea71760e303107f44303864869918</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SourceFieldName</sys_name><sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package><sys_policy/><sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope><sys_update_name>sys_sg_input_attribute_2d7ea71760e303107f44303864869918</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-10-01 08:34:10</sys_updated_on><translated_value/><value>claim_number</value></sys_sg_input_attribute></record_update>]]></payload>
+        <payload_hash>-389395692</payload_hash>
+        <record_name>SourceFieldName</record_name>
+        <reverted_from/>
+        <source>35f2b5e290d303107f44f983cda03e4e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 08:34:10</sys_created_on>
+        <sys_id>a97ea71760e303107f4430386486991b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0f69982600000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 08:34:10</sys_updated_on>
+        <type>Input Attribute</type>
+        <update_guid>697ea7175fe303101926ae895f33751a</update_guid>
+        <update_guid_history>697ea7175fe303101926ae895f33751a:-389395692</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 09:12:55</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_input_attribute">sys_sg_input_attribute</sys_db_object>
+        <sys_id>80d91edc989b4a178b59d17a834c8f61</sys_id>
+        <sys_metadata>2d7ea71760e303107f44303864869918</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SourceFieldName</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_scope_delete display_value="">67a7396272c44b2e993ac450b69916a4</sys_scope_delete>
+        <sys_update_name>sys_sg_input_attribute_2d7ea71760e303107f44303864869918</sys_update_name>
+        <sys_update_version display_value="sys_sg_input_attribute_2d7ea71760e303107f44303864869918">a97ea71760e303107f4430386486991b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 09:12:55</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

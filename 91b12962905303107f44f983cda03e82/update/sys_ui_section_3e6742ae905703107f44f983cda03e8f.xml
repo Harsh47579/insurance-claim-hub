@@ -4,13 +4,13 @@
             <element>.begin_split</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>3e6782ae905703107f44f983cda03ebd</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>ff5a11f374a703107f44d2bf7a7674d9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type>.begin_split</type>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>claim_number</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>f26782ae905703107f44f983cda03ebe</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>7f5a11f374a703107f44d2bf7a7674da</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,141 +32,281 @@
             <element>claimant</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>ba6782ae905703107f44f983cda03ebe</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>775a11f374a703107f44d2bf7a7674db</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>status</element>
+            <element>checkpoint</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>726782ae905703107f44f983cda03ebf</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674f4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>statu0</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>policy_number</element>
-            <position>4</position>
+            <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>3a6782ae905703107f44f983cda03ebf</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674f5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>fraud_risk</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>fraud_risk_score</element>
-            <position>5</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>fe6782ae905703107f44f983cda03ebf</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674f6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>6</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>b66782ae905703107f44f983cda03ec0</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674f7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>incident_date</element>
-            <position>7</position>
+            <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>7e6782ae905703107f44f983cda03ec0</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674f7</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>approval_status</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674f8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>claim_amount</element>
-            <position>8</position>
+            <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>366782ae905703107f44f983cda03ec1</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674f8</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>assigned_adjuster</element>
-            <position>9</position>
+            <position>12</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>fa6782ae905703107f44f983cda03ec1</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674f9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>claim_type</element>
-            <position>10</position>
+            <position>13</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>b26782ae905703107f44f983cda03ec2</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674f9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>stage</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674fa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>11</position>
+            <position>15</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-09-16 06:52:49</sys_created_on>
-            <sys_id>7a6782ae905703107f44f983cda03ec2</sys_id>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674fa</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-09-16 06:52:49</sys_updated_on>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assignment_group</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674fb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>fraud_explanation</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674fc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>estimated_loss</element>
+            <position>19</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674fc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>payment_transaction_id</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>f35a11f374a703107f44d2bf7a7674fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>payment_status</element>
+            <position>21</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-02 11:04:06</sys_created_on>
+            <sys_id>fb5a11f374a703107f44d2bf7a7674fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_insurance_0_claim" sys_domain="global" view="Default view">3e6742ae905703107f44f983cda03e8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-02 11:04:06</sys_updated_on>
+            <sys_user/>
+            <type/>
         </sys_ui_element>
         <sys_ui_section action="INSERT_OR_UPDATE">
             <caption/>

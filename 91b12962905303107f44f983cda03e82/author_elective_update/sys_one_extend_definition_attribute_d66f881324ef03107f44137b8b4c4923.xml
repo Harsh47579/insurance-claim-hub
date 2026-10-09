@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_definition_attribute">
+    <sys_one_extend_definition_attribute action="DELETE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <apply_filter>false</apply_filter>
+        <attribute_label/>
+        <capability display_value="Insurce Claim AI Assistant">7ddf3743246f03107f44137b8b4c49eb</capability>
+        <choice_list/>
+        <contains_large_input>false</contains_large_input>
+        <data_type>string</data_type>
+        <default_value>CLM000010</default_value>
+        <definition/>
+        <description>Claim Number</description>
+        <group/>
+        <hidden>false</hidden>
+        <info/>
+        <label>claimNumber</label>
+        <mandatory>false</mandatory>
+        <name>claimnumber</name>
+        <order>100</order>
+        <schema/>
+        <sys_class_name>sys_one_extend_definition_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-30 16:19:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d66f881324ef03107f44137b8b4c4923</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>claimnumber</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_one_extend_definition_attribute_d66f881324ef03107f44137b8b4c4923</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-30 16:19:39</sys_updated_on>
+        <translate>false</translate>
+        <truncate>false</truncate>
+        <type>input</type>
+        <user_query>false</user_query>
+    </sys_one_extend_definition_attribute>
+    <sys_translated_text action="DELETE" query="documentkey=d66f881324ef03107f44137b8b4c4923"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</application>
+        <file_path/>
+        <instance_id>35d18dc7c38fcf94a03197af05013126</instance_id>
+        <instance_name>ltm-hck-2876-0020</instance_name>
+        <name>sys_one_extend_definition_attribute_d66f881324ef03107f44137b8b4c4923</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_definition_attribute"><sys_one_extend_definition_attribute action="INSERT_OR_UPDATE"><active>true</active><advanced>false</advanced><apply_filter>false</apply_filter><attribute_label/><capability display_value="Insurce Claim AI Assistant">7ddf3743246f03107f44137b8b4c49eb</capability><choice_list/><contains_large_input>false</contains_large_input><data_type>string</data_type><default_value>CLM000010</default_value><definition/><description>Claim Number</description><group/><hidden>false</hidden><info/><label>claimNumber</label><mandatory>false</mandatory><name>claimnumber</name><order>100</order><schema/><sys_class_name>sys_one_extend_definition_attribute</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-09-30 16:19:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d66f881324ef03107f44137b8b4c4923</sys_id><sys_mod_count>0</sys_mod_count><sys_name>claimnumber</sys_name><sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package><sys_policy/><sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope><sys_update_name>sys_one_extend_definition_attribute_d66f881324ef03107f44137b8b4c4923</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-09-30 16:19:39</sys_updated_on><translate>false</translate><truncate>false</truncate><type>input</type><user_query>false</user_query></sys_one_extend_definition_attribute><sys_translated_text action="delete_multiple" query="documentkey=d66f881324ef03107f44137b8b4c4923"/></record_update>]]></payload>
+        <payload_hash>-601341514</payload_hash>
+        <record_name>claimnumber</record_name>
+        <reverted_from/>
+        <source>35f2b5e290d303107f44f983cda03e4e</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-30 16:19:39</sys_created_on>
+        <sys_id>2e6f881324ef03107f44137b8b4c4926</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a0f31d50440000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-30 16:19:39</sys_updated_on>
+        <type>OneExtend Capability Attribute</type>
+        <update_guid>ee6f88134eef03102aee79d88bb30425</update_guid>
+        <update_guid_history>ee6f88134eef03102aee79d88bb30425:-601341514</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-30 16:20:27</sys_created_on>
+        <sys_db_object display_value="" name="sys_one_extend_definition_attribute">sys_one_extend_definition_attribute</sys_db_object>
+        <sys_id>018d755b15184d80b60b96c92b332400</sys_id>
+        <sys_metadata>d66f881324ef03107f44137b8b4c4923</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>claimnumber</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_scope_delete display_value="">67a7396272c44b2e993ac450b69916a4</sys_scope_delete>
+        <sys_update_name>sys_one_extend_definition_attribute_d66f881324ef03107f44137b8b4c4923</sys_update_name>
+        <sys_update_version display_value="sys_one_extend_definition_attribute_d66f881324ef03107f44137b8b4c4923">2e6f881324ef03107f44137b8b4c4926</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-30 16:20:27</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

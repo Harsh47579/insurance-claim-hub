@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <additional_configurations>{"skill_config_id":"badfb743246f03107f44137b8b4c490d"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>f5df7743246f03107f44137b8b4c493a</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <documentation/>
+        <max_tokens>500</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic_small</model>
+        <name>Claim AI Analysis</name>
+        <parent/>
+        <prompt>You are an AI Insurance Claims Assistant.
+
+Analyze the provided insurance claim record.
+
+Use the claim information available in the Claim record to answer the user's question accurately.
+
+
+
+Do not invent information that is not available in the claim record.
+
+If the requested information is unavailable, clearly say that the information is not available.
+
+Provide a concise and easy-to-understand response suitable for a claims user or claims adjuster.
+
+
+claim details:
+
+Claim Number:  {{claim.claim_number}} 
+Claim Type:  {{claim.claim_type}} 
+Claim Amount:  {{claim.claim_amount}} 
+Approval Status:  {{claim.statu0}}  
+Checkpoint:  {{claim.checkpoint}} 
+Assigned Adjuster:  {{claim.assigned_adjuster}} 
+Assignment Group:  {{claim.assignment_group}} 
+Claimant:  {{claim.claimant}} </prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <provider_company/>
+        <request_tokens>32018</request_tokens>
+        <show_in_prompt_library>false</show_in_prompt_library>
+        <state>draft</state>
+        <structured_output_enabled>false</structured_output_enabled>
+        <structured_output_schema/>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-30 15:11:38</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>42df7743246f03107f44137b8b4c4958</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>f5df7743246f03107f44137b8b4c493a</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_generative_ai_config_42df7743246f03107f44137b8b4c4958</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-30 16:14:51</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>

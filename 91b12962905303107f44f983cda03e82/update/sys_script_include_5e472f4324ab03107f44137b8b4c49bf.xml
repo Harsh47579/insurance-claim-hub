@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_snc_insurance_0.ClaimAssistantUtil</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ClaimAssistantUtil</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ClaimAssistantUtil = Class.create();
+
+ClaimAssistantUtil.prototype = {
+
+    initialize: function() {},
+
+    // Change these names only if your actual Claim fields are different
+    F: {
+        number: 'number',
+        stage: 'stage',
+        status: 'statu0',
+        checkpoint: 'checkpoint',
+        missing: 'missing_information',
+        completeness: 'completeness',
+        assigned: 'assigned_to',
+        payment: 'payment_status',
+        txn: 'payment_transaction_id'
+    },
+
+    CLAIM_TABLE: 'x_snc_insurance_0_claim',
+    QA_TABLE: 'x_snc_insurance_0_claim_assistant_qa',
+
+    STAGE_TEXT: {
+        'Submitted': 'We have received your claim and it will be picked up shortly.',
+        'Under Review': 'Your claim and documents are being checked by our team.',
+        'On Hold': 'Your claim is paused until we receive the items listed under missing documents.',
+        'In Assessment': 'Our team is assessing your claim.',
+        'Pending Approval': 'Your claim is waiting for a final review by a senior team member.',
+        'Settled': 'Your claim has been settled. Please check payment details in your claim.',
+        'Closed': 'Your claim is closed.'
+    },
+
+    NEXT_STEP: {
+        'INTAKE': 'We are registering your claim and will create your document checklist.',
+        'DOC_VERIFICATION': 'Once all your documents are received and checked, we will continue reviewing your claim.',
+        'FRAUD_REVIEW': 'Your documents are complete. Our team is now doing the standard review of your claim.',
+        'SURVEY': 'Our team may arrange an assessment of the vehicle damage and will contact you if needed.',
+        'ADJUSTER_REVIEW': 'An adjuster is reviewing your claim and will contact you if anything more is needed.',
+        'SETTLEMENT': 'Our team is preparing the settlement details for review.',
+        'APPROVAL': 'Your claim is waiting for final review. You will be notified of the outcome.',
+        'PAYMENT': 'Your claim has been cleared and payment is being processed.',
+        'CLOSED': 'Your claim is complete. Nothing more is needed from you.'
+    },
+
+    FALLBACK: 'I could not find that information. Please contact your assigned adjuster.',
+
+    buildAnswers: function(gr) {
+
+        var f = this.F;
+
+        var num = gr.getValue(f.number);
+        var stage = gr.getValue(f.stage) || 'Submitted';
+        var cp = String(gr.getValue(f.checkpoint) || 'INTAKE').toUpperCase();
+        var missing = gr.getValue(f.missing);
+        var pct = gr.getValue(f.completeness) || '0';
+        var pay = gr.getValue(f.payment) || 'Not Initiated';
+        var adj = gr.getDisplayValue(f.assigned);
+
+        var onHold = (gr.getValue(f.status) == 'On Hold');
+
+        var stageTxt = this.STAGE_TEXT[stage] || '';
+        var nextTxt = this.NEXT_STEP[cp] || this.FALLBACK;
+
+        var A = [];
+
+        A.push({
+            key: 'STATUS',
+            order: 100,
+            q: 'What is the status of my claim?',
+            a: 'Your claim ' + num + ' is at the "' + stage + '" stage. ' + stageTxt
+        });
+
+        A.push({
+            key: 'MISSING',
+            order: 110,
+            q: 'What documents are missing?',
+            a: missing ?
+                'We still need: ' + missing + '. You can upload them from the Documents section of your claim.' :
+                'Good news: no documents are pending from you right now.'
+        });
+
+        A.push({
+            key: 'NEXT',
+            order: 120,
+            q: 'What happens next?',
+            a: nextTxt
+        });
+
+        A.push({
+            key: 'HOLD',
+            order: 130,
+            q: 'Why is my claim on hold?',
+            a: onHold ?
+                'Your claim is paused because we are waiting for: ' +
+                (missing || 'some information') +
+                '. Nothing else is needed from you right now.' :
+                'Your claim is not on hold. It is currently at the "' + stage + '" stage.'
+        });
+		A.push({
+            key: 'PROGRESS',
+            order: 140,
+            q: 'How complete is my claim file?',
+            a: pct + '% of your required documents have been verified.'
+        });
+
+        A.push({
+            key: 'UPLOAD',
+            order: 150,
+            q: 'How do I upload a document?',
+            a: 'Open your claim, tap the document marked Required, choose Camera or Gallery, and submit. You will get a notification once it is received.'
+        });
+
+        A.push({
+            key: 'WHO',
+            order: 160,
+            q: 'Who is handling my claim?',
+            a: adj ?
+                'Your claim is being handled by ' + adj + '.' :
+                'Your claim has not been assigned to an adjuster yet. It will be assigned soon.'
+        });
+
+        var payTxt = {
+            'Not Initiated': 'Payment is processed only after your claim is reviewed and approved. We will notify you.',
+            'Processing': 'Your payment is being processed. You will be notified when it is complete.',
+            'Paid': 'Your settlement payment is marked as paid. Reference: ' +
+                (gr.getValue(f.txn) || 'available in your claim') + '.',
+            'Failed': 'There was a problem with the payment. Your adjuster will contact you.'
+        };
+
+        A.push({
+            key: 'PAYMENT',
+            order: 170,
+            q: 'What is my payment status?',
+            a: payTxt[pay] || 'Your payment status is ' + pay + '.'
+        });
+
+        A.push({
+            key: 'TIMELINE',
+            order: 180,
+            q: 'How long will my claim take?',
+            a: 'We cannot promise an exact date. Processing time depends on the review and information required for your claim.'
+        });
+
+        A.push({
+            key: 'DEDUCT',
+            order: 190,
+            q: 'What is a deductible?',
+            a: 'A deductible is the amount you pay out of pocket before your insurance coverage applies.'
+        });
+
+        A.push({
+            key: 'HUMAN',
+            order: 200,
+            q: 'I want to talk to a person',
+            a: adj ?
+                'Please contact your adjuster, ' + adj + ', for further help.' :
+                'Please contact your claims team for further help.'
+        });
+
+        return A;
+    },
+
+    syncForClaim: function(gr) {
+
+        var A = this.buildAnswers(gr);
+
+        var old = new GlideRecord(this.QA_TABLE);
+        old.addQuery('claim', gr.getUniqueValue());
+        old.query();
+
+        while (old.next()) {
+            old.deleteRecord();
+        }
+
+        for (var i = 0; i < A.length; i++) {
+
+            var qa = new GlideRecord(this.QA_TABLE);
+
+            qa.initialize();
+            qa.setValue('claim', gr.getUniqueValue());
+            qa.setValue('question_key', A[i].key);
+            qa.setValue('question', A[i].q);
+            qa.setValue('answer', A[i].a);
+            qa.setValue('sort_order', A[i].order);
+
+            qa.insert();
+        }
+    },
+
+   getAnswerForUser: function(userSysId, key) {
+
+    var c = new GlideRecord(this.CLAIM_TABLE);
+
+    c.addQuery('claimant.linked_user', userSysId);
+    c.orderByDesc('sys_created_on');
+    c.setLimit(1);
+    c.query();
+
+    if (!c.next())
+        return 'I could not find a claim linked to your account.';
+
+    var A = this.buildAnswers(c);
+
+    var text = String(key || '').toLowerCase().trim();
+
+    // Remove common punctuation
+    text = text.replace(/[?.,!]/g, ' ');
+
+    var resolvedKey = '';
+
+    // STATUS
+    if (
+        text.indexOf('status') >= 0 ||
+        text.indexOf('current stage') >= 0 ||
+        text.indexOf('claim stage') >= 0 ||
+        text.indexOf('where is my claim') >= 0 ||
+        text.indexOf('where does my claim') >= 0 ||
+        text.indexOf('claim update') >= 0
+    ) {
+        resolvedKey = 'STATUS';
+    }
+
+    // MISSING DOCUMENTS
+    else if (
+        text.indexOf('missing document') >= 0 ||
+        text.indexOf('missing documents') >= 0 ||
+        text.indexOf('which document') >= 0 ||
+        text.indexOf('what document') >= 0 ||
+        text.indexOf('documents needed') >= 0 ||
+        text.indexOf('documents required') >= 0 ||
+        text.indexOf('pending document') >= 0
+    ) {
+        resolvedKey = 'MISSING';
+    }
+
+    // NEXT STEP
+    else if (
+        text.indexOf('what happens next') >= 0 ||
+        text.indexOf('what next') >= 0 ||
+        text.indexOf('next step') >= 0 ||
+        text.indexOf('next') >= 0 ||
+        text.indexOf('after this') >= 0 ||
+        text.indexOf('aage') >= 0 ||
+        text.indexOf('agla step') >= 0 ||
+        text.indexOf('further') >= 0
+    ) {
+        resolvedKey = 'NEXT';
+    }
+
+    // ON HOLD
+    else if (
+        text.indexOf('on hold') >= 0 ||
+        text.indexOf('why hold') >= 0 ||
+        text.indexOf('why is my claim paused') >= 0 ||
+        text.indexOf('paused') >= 0 ||
+        text.indexOf('rok') >= 0
+    ) {
+        resolvedKey = 'HOLD';
+    }
+
+    // COMPLETENESS / PROGRESS
+    else if (
+        text.indexOf('complete') >= 0 ||
+        text.indexOf('completion') >= 0 ||
+        text.indexOf('progress') >= 0 ||
+        text.indexOf('how much is done') >= 0 ||
+        text.indexOf('kitna complete') >= 0
+    ) {
+        resolvedKey = 'PROGRESS';
+    }
+
+    // UPLOAD
+    else if (
+        text.indexOf('upload') >= 0 ||
+        text.indexOf('document upload') >= 0 ||
+        text.indexOf('how to upload') >= 0 ||
+        text.indexOf('add document') >= 0
+    ) {
+        resolvedKey = 'UPLOAD';
+    }
+
+    // ASSIGNED PERSON
+    else if (
+        text.indexOf('who is handling') >= 0 ||
+        text.indexOf('who is assigned') >= 0 ||
+        text.indexOf('adjuster') >= 0 ||
+        text.indexOf('assigned person') >= 0 ||
+        text.indexOf('who handles') >= 0
+    ) {
+        resolvedKey = 'WHO';
+    }
+
+    // PAYMENT
+    else if (
+        text.indexOf('payment') >= 0 ||
+        text.indexOf('paid') >= 0 ||
+        text.indexOf('payment status') >= 0 ||
+        text.indexOf('money') >= 0 ||
+        text.indexOf('settlement payment') >= 0
+    ) {
+        resolvedKey = 'PAYMENT';
+    }
+
+    // TIMELINE
+    else if (
+        text.indexOf('how long') >= 0 ||
+        text.indexOf('how much time') >= 0 ||
+        text.indexOf('when will') >= 0 ||
+        text.indexOf('time') >= 0 ||
+        text.indexOf('days') >= 0 ||
+        text.indexOf('kab tak') >= 0
+    ) {
+        resolvedKey = 'TIMELINE';
+    }
+
+    // DEDUCTIBLE
+    else if (
+        text.indexOf('deductible') >= 0 ||
+        text.indexOf('out of pocket') >= 0
+    ) {
+        resolvedKey = 'DEDUCT';
+    }
+
+    // HUMAN / AGENT
+    else if (
+        text.indexOf('person') >= 0 ||
+        text.indexOf('human') >= 0 ||
+        text.indexOf('agent') >= 0 ||
+        text.indexOf('talk to someone') >= 0 ||
+        text.indexOf('talk to a person') >= 0 ||
+        text.indexOf('contact') >= 0
+    ) {
+        resolvedKey = 'HUMAN';
+    }
+
+    // If no intent detected
+    if (!resolvedKey)
+        return this.FALLBACK;
+
+    // Return matching answer
+    for (var i = 0; i < A.length; i++) {
+if (String(A[i].key).toUpperCase() == resolvedKey)
+            return this.sanitize(A[i].a);
+    }
+
+    return this.FALLBACK;
+},
+    sanitize: function(text) {
+
+        var banned = [
+            /fraud/i,
+            /suspicious/i,
+            /\bsiu\b/i,
+            /risk score/i,
+            /\binvestigat/i,
+            /\breject/i,
+            /guarantee/i,
+            /you will (receive|get) (rs|₹|inr|a payment|\d)/i
+        ];
+
+        for (var i = 0; i < banned.length; i++) {
+            if (banned[i].test(text))
+                return this.FALLBACK;
+        }
+
+        return text;
+    },
+
+    type: 'ClaimAssistantUtil'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-30 13:33:40</sys_created_on>
+        <sys_id>5e472f4324ab03107f44137b8b4c49bf</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>ClaimAssistantUtil</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_script_include_5e472f4324ab03107f44137b8b4c49bf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 07:49:16</sys_updated_on>
+    </sys_script_include>
+</record_update>

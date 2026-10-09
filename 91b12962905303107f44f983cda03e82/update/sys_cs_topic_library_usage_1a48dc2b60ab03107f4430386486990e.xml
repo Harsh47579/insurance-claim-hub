@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cs_topic_library_usage">
+    <sys_cs_topic_library_usage action="INSERT_OR_UPDATE">
+        <calling_cs_topic_id display_value="insurance_claim_assistant">0a48dc2b60ab03107f44303864869905</calling_cs_topic_id>
+        <library_cs_topic_id display_value="Data Collector">4c19933e4322211006650464dbb8f22d</library_cs_topic_id>
+        <library_usage>{"type":"LibraryCall","library_topic_name":"Data Collector","library_topic_id":"4c19933e4322211006650464dbb8f22d","library_topic_is_template":false,"parameter-mappings":[{"parameter-name":"definition","value":{"type":"String","mode":"script","value":"(function execute() {\n        var config = {\n            configuration: {\"purpose\":\"{{0}}\",\"inputs\":[{\"name\":\"choose_claim\",\"type\":\"reference\",\"discoverable\":true,\"description\":\"Select the insurance claim you want to check.\",\"skipMode\":\"'simple'\",\"skipCondition\":\"\\\"\\\"\",\"helpText\":\"false\",\"choiceMode\":\"'simple'\",\"table\":\"'x_snc_insurance_0_claim'\",\"multipleSelect\":\"false\",\"autoSelect\":\"true\",\"conditionMode\":\"'simple'\",\"condition\":\"\\\"claim_numberISNOTEMPTY\\\"\",\"applicability\":\"\",\"validation\":\"\"},{\"name\":\"ask_question\",\"type\":\"string\",\"discoverable\":true,\"description\":\"what would you like to know about this claim\",\"skipMode\":\"'simple'\",\"skipCondition\":\"\\\"\\\"\",\"helpText\":\"false\",\"applicability\":\"\",\"validation\":\"\"}],\"instructions\":\"{{1}}\",\"advanced_parameters\":\"{{2}}\",\"callingTask\":\"{{3}}\",\"confirm_summary\":false,\"slots\":[],\"applicability\":\"\",\"classificationOverrides\":[]}\n        };\n        return JSON.stringify(config);\n    })()"},"metadata":{"type":"String","list":false,"items":[],"use_items":false}},{"parameter-name":"inputs","metadata":{"type":"String","list":true,"items":[{"type":"String","mode":"string","value":""},{"type":"String","mode":"string","value":""},{"type":"String","mode":"string","value":""},{"type":"String","mode":"script","value":"(function() { return vaSystem.getConversationTaskId()})()"}],"use_items":true}}],"return-value-mappings":[{"main_topic_variable_namespace":"vaInputs","library_topic_return_parameter_name":"outputs","main_topic_mapped_variable_name":"ai_data_collector_102bf1fddd8c459f9ab85739a441cdc9_output"}],"header_card_fields":[],"input_parameters_mode":"dynamic","output_parameters_mode":"dynamic","id":"102bf1fddd8c459f9ab85739a441cdc9","name":"Choose claim","goal_id":"primary","expert_mode":false,"variableIds":["48556fad4aa54f57a7b2fd6c49ca6d8d","a6fdc82d788e4927b0fea73de6f03746"]}</library_usage>
+        <node_id>102bf1fddd8c459f9ab85739a441cdc9</node_id>
+        <sys_class_name>sys_cs_topic_library_usage</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 11:36:54</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>1a48dc2b60ab03107f4430386486990e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_cs_topic_library_usage_1a48dc2b60ab03107f4430386486990e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 11:36:54</sys_updated_on>
+    </sys_cs_topic_library_usage>
+</record_update>

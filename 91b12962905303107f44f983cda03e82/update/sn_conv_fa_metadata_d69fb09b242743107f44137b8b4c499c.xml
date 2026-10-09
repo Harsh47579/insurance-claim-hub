@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_conv_fa_metadata">
+    <sn_conv_fa_metadata action="INSERT_OR_UPDATE">
+        <asset_document>762a63c724ab03107f44137b8b4c490f</asset_document>
+        <asset_table>sys_hub_action_type_definition</asset_table>
+        <description>AI Assistant for insurance cclaimant that answers questions abou their claim status, documents, policy coverage, setlement and claim related information.</description>
+        <io_metadata>{"inputs":[{"internal_name":"claim","hint":"The insurance claim record the use wants to ask about.","defaultValue":"","isHidden":false},{"internal_name":"question_key","hint":"The users question about the claim, such as status,documents, policy coverage, setlement, or other information.","defaultValue":"","isHidden":false}],"outputs":[{"internal_name":"answer","hint":"The answer to the users question based on the selected insurance claim.","defaultValue":"","isHidden":false}]}</io_metadata>
+        <name>AI Claim Assistant</name>
+        <required_translations>[{"message":"The insurance claim record the use wants to ask about.","comment":"Translation required for hint","code":"sn_conv_fa"},{"message":"The users question about the claim, such as status,documents, policy coverage, setlement, or other information.","comment":"Translation required for hint","code":"sn_conv_fa"},{"message":"The answer to the users question based on the selected insurance claim.","comment":"Translation required for hint","code":"sn_conv_fa"}]</required_translations>
+        <show_error>true</show_error>
+        <state>compatible</state>
+        <sys_class_name>sn_conv_fa_metadata</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-09-30 19:50:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>d69fb09b242743107f44137b8b4c499c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AI Claim Assistant</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sn_conv_fa_metadata_d69fb09b242743107f44137b8b4c499c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-09-30 19:50:11</sys_updated_on>
+    </sn_conv_fa_metadata>
+    <sys_translated_text action="delete_multiple" query="documentkey=d69fb09b242743107f44137b8b4c499c"/>
+</record_update>

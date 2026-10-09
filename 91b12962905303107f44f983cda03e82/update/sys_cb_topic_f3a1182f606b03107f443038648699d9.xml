@@ -1,0 +1,710 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_cb_topic">
+    <sys_cb_topic action="INSERT_OR_UPDATE">
+        <applicability/>
+        <applicability_mode>query</applicability_mode>
+        <autopilot_topic>false</autopilot_topic>
+        <category/>
+        <channels/>
+        <connect_queue/>
+        <context_profiles/>
+        <description>Helps insurance claimants report a new claim, check the status of an existing claim, and get answers about their claim.</description>
+        <dialog_acts_enabled>false</dialog_acts_enabled>
+        <expose_on_palette>false</expose_on_palette>
+        <flexible_conversation_switching>false</flexible_conversation_switching>
+        <foundational>false</foundational>
+        <graph>{
+  "graph_api_version": "1.0.82",
+  "goals": {
+    "primary": {
+      "id": "primary",
+      "trigger": {
+        "type": "primary"
+      },
+      "name": "primary",
+      "applicability": "",
+      "description": "",
+      "nodes": {
+        "dff4fc8884134524b1da444913f9f5e0": {
+          "id": "dff4fc8884134524b1da444913f9f5e0",
+          "stepType": "Start",
+          "name": "Start",
+          "greetingResponse": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "ed4169cddec04984add31c9dd30dc25a": {
+          "id": "ed4169cddec04984add31c9dd30dc25a",
+          "stepType": "TerminateGoal",
+          "name": "End",
+          "confirmationMessage": {
+            "mode": "simple",
+            "value": ""
+          }
+        },
+        "0dcf95c35c4f4132a64d46fc66dce78e": {
+          "id": "0dcf95c35c4f4132a64d46fc66dce78e",
+          "name": "action",
+          "invocationType": "action",
+          "stepType": "FlowAction",
+          "actionSpoke": "91b12962905303107f44f983cda03e82",
+          "actionSpokeAction": "581deb0f24ab03107f44137b8b4c49a0",
+          "actionWaitType": "sync",
+          "actionRunAs": "session_user",
+          "permissionsNote": "By default, the Action executes based on the permissions of the user who initiated the conversation. For elevated privileges, you can set to System User.",
+          "actionSecureField": false,
+          "actionSelectSecureField": "",
+          "actionPromptSecureField": {
+            "mode": "simple",
+            "value": ""
+          },
+          "actionConfirmPromptSecureField": {
+            "mode": "simple",
+            "value": ""
+          },
+          "actionNonSecureChannelMessage": {
+            "mode": "simple",
+            "value": ""
+          },
+          "actionInputs": {
+            "input-claim": {
+              "value": "{{vaInputs.choose_claim}}",
+              "mode": "data_pill"
+            },
+            "input-question_key": {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.ask_question}}",
+                        "displayValue": "Input Variables➛Ask Question"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "string"
+            }
+          },
+          "actionOutputs": {
+            "output-__action_status__": [
+              {
+                "id": "4c87481102484c6cab623de45ec79f63",
+                "mapping": "Action Status",
+                "disabled": false,
+                "type": "object",
+                "value": "Action Status",
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": "",
+                "variable": "Action Status",
+                "variableName": "action_status"
+              }
+            ],
+            "output-answer": [
+              {
+                "id": "204b2059585e4ae1ae126d7a5a6e4708",
+                "mapping": "answer",
+                "disabled": false,
+                "type": "string",
+                "value": "answer",
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": "",
+                "variable": "Answer",
+                "variableName": "answer"
+              }
+            ],
+            "output-__dont_treat_as_error__": [
+              {
+                "id": "a56de996514f48739d0f843ca1a174b3",
+                "mapping": "Don't Treat as Error",
+                "disabled": false,
+                "type": "boolean",
+                "value": "Don't Treat as Error",
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": "",
+                "variable": "Don't Treat As Error",
+                "variableName": "don_t_treat_as_error"
+              }
+            ]
+          },
+          "actionDefinition": {
+            "id": "581deb0f24ab03107f44137b8b4c49a0",
+            "latest_snapshot_id": "581deb0f24ab03107f44137b8b4c49a0",
+            "parent_id": "762a63c724ab03107f44137b8b4c490f",
+            "type": "action",
+            "name": "ai_claim_assistant",
+            "label": "AI Claim Assistant",
+            "scope_id": "91b12962905303107f44f983cda03e82",
+            "description": "",
+            "category": "",
+            "parameters_have_loaded": true,
+            "input_parameters": [
+              {
+                "supported_input_modes": [
+                  "script",
+                  "data_pill",
+                  "data_entry"
+                ],
+                "name": "claim",
+                "label": "claim",
+                "type": "reference",
+                "order": 1,
+                "required": true,
+                "value": [],
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": "",
+                "query": "",
+                "table": "x_snc_insurance_0_claim"
+              },
+              {
+                "supported_input_modes": [
+                  "script",
+                  "data_pill",
+                  "data_entry"
+                ],
+                "name": "question_key",
+                "label": "question_key",
+                "type": "string",
+                "order": 2,
+                "required": true,
+                "value": [],
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": ""
+              }
+            ],
+            "output_parameters": [
+              {
+                "name": "__action_status__",
+                "label": "Action Status",
+                "type": "object",
+                "order": 1,
+                "required": false,
+                "value": [],
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": ""
+              },
+              {
+                "name": "answer",
+                "label": "answer",
+                "type": "string",
+                "order": 2,
+                "required": false,
+                "value": [],
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": ""
+              },
+              {
+                "name": "__dont_treat_as_error__",
+                "label": "Don't Treat as Error",
+                "type": "boolean",
+                "order": 3,
+                "required": false,
+                "value": [],
+                "description": "",
+                "is_list_data_entry": false,
+                "dependent_on_field": ""
+              }
+            ],
+            "is_data_stream": false
+          },
+          "subflowSecureField": false,
+          "subflowSelectSecureField": "",
+          "subflowPromptSecureField": {
+            "mode": "simple",
+            "value": ""
+          },
+          "subflowConfirmPromptSecureField": {
+            "mode": "simple",
+            "value": ""
+          },
+          "subflowNonSecureChannelMessage": {
+            "mode": "simple",
+            "value": "This action is not supported on this channel."
+          },
+          "variableIds": [
+            "4c87481102484c6cab623de45ec79f63",
+            "204b2059585e4ae1ae126d7a5a6e4708",
+            "a56de996514f48739d0f843ca1a174b3"
+          ],
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        },
+        "102bf1fddd8c459f9ab85739a441cdc9": {
+          "id": "102bf1fddd8c459f9ab85739a441cdc9",
+          "stepType": "StandaloneAIReferenceChoicePrompt",
+          "name": "Choose claim",
+          "purpose": {
+            "value": "",
+            "mode": "simple"
+          },
+          "instructions": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputs": [
+            {
+              "itemId": "640b7b23e9de4d5d83b54234257b4f39",
+              "displayName": "Choose claim",
+              "name": "choose_claim",
+              "description": "Select the insurance claim you want to check.",
+              "discoverable": true,
+              "dynamicDescription": {
+                "value": "",
+                "mode": "simple"
+              },
+              "type": "reference",
+              "variableId": "48556fad4aa54f57a7b2fd6c49ca6d8d",
+              "choices": [
+                {
+                  "label": "",
+                  "value": ""
+                },
+                {
+                  "label": "",
+                  "value": ""
+                }
+              ],
+              "mode": "glide_record",
+              "script": "",
+              "condition": {
+                "mode": "glide_query",
+                "value": "claim_numberISNOTEMPTY"
+              },
+              "stepType": "ReferenceChoicePrompt",
+              "enforcePrompt": false,
+              "helpText": false,
+              "skippable": {
+                "value": "",
+                "mode": "query"
+              },
+              "applicability": {
+                "value": "",
+                "mode": "query"
+              },
+              "promptMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "helpTextMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "inputType": {
+                "format": "Text",
+                "script": ""
+              },
+              "isMultipleSelect": false,
+              "validation": "",
+              "autoSelect": true,
+              "hasCardHeader": false,
+              "cardMetadata": {
+                "mode": "card",
+                "metadataScript": "",
+                "cardTemplate": "",
+                "cardFields": {},
+                "cardDefinition": {}
+              }
+            }
+          ],
+          "outputs": [],
+          "advanced_parameters": "",
+          "confirmSummary": false,
+          "useSlots": false,
+          "slots": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "hiddenVariableIds": [
+            "dc98af78611d4939961993562b1d18b6"
+          ],
+          "hiddenVariableNames": [
+            "ai_data_collector_102bf1fddd8c459f9ab85739a441cdc9_output"
+          ],
+          "classificationEnabled": false,
+          "classificationOverrides": [],
+          "standalone": true,
+          "variableIds": [
+            "48556fad4aa54f57a7b2fd6c49ca6d8d"
+          ]
+        },
+        "4da4b2580eda4f29a76e4840ed66b197": {
+          "id": "4da4b2580eda4f29a76e4840ed66b197",
+          "stepType": "StandaloneAITextPrompt",
+          "name": "Ask Question",
+          "purpose": {
+            "value": "",
+            "mode": "simple"
+          },
+          "instructions": {
+            "value": "",
+            "mode": "simple"
+          },
+          "inputs": [
+            {
+              "itemId": "eb5d7da066d34183849d1ad09dd5a47c",
+              "displayName": "Ask Question",
+              "name": "ask_question",
+              "description": "what would you like to know about this claim",
+              "discoverable": true,
+              "dynamicDescription": {
+                "value": "",
+                "mode": "simple"
+              },
+              "type": "string",
+              "variableId": "a6fdc82d788e4927b0fea73de6f03746",
+              "choices": [
+                {
+                  "label": "",
+                  "value": ""
+                },
+                {
+                  "label": "",
+                  "value": ""
+                }
+              ],
+              "mode": "",
+              "script": "",
+              "condition": {
+                "value": "",
+                "mode": "glide_query"
+              },
+              "stepType": "TextPrompt",
+              "enforcePrompt": false,
+              "helpText": false,
+              "skippable": {
+                "value": "",
+                "mode": "query"
+              },
+              "applicability": {
+                "value": "",
+                "mode": "query"
+              },
+              "promptMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "helpTextMessage": {
+                "value": "",
+                "mode": "simple"
+              },
+              "inputType": {
+                "format": "Text",
+                "script": ""
+              },
+              "isMultipleSelect": false,
+              "validation": "",
+              "autoSelect": true,
+              "hasCardHeader": false,
+              "cardMetadata": {
+                "mode": "card",
+                "metadataScript": "",
+                "cardTemplate": "",
+                "cardFields": {},
+                "cardDefinition": {}
+              }
+            }
+          ],
+          "outputs": [],
+          "advanced_parameters": "",
+          "confirmSummary": false,
+          "useSlots": false,
+          "slots": "",
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          },
+          "hiddenVariableIds": [
+            "60ffd5364e794a9dbfb059dc15a0bc4d"
+          ],
+          "hiddenVariableNames": [
+            "ai_data_collector_4da4b2580eda4f29a76e4840ed66b197_output"
+          ],
+          "classificationEnabled": false,
+          "classificationOverrides": [],
+          "standalone": true,
+          "variableIds": [
+            "a6fdc82d788e4927b0fea73de6f03746"
+          ]
+        },
+        "490d20b8e22b4c2ab69d18946c1e615a": {
+          "id": "490d20b8e22b4c2ab69d18946c1e615a",
+          "stepType": "TextOutput",
+          "name": "Show AI Answer",
+          "secure": false,
+          "value": [
+            {
+              "value": [
+                {
+                  "type": "paragraph",
+                  "children": [
+                    {
+                      "text": ""
+                    },
+                    {
+                      "type": "datapill",
+                      "dataPill": {
+                        "value": "{{vaInputs.answer}}",
+                        "displayValue": "Input Variables➛Answer"
+                      },
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ]
+                    },
+                    {
+                      "text": ""
+                    }
+                  ]
+                }
+              ],
+              "mode": "simple",
+              "_key": "693f1fa833e745748baf57a274690613"
+            }
+          ],
+          "isCollapsible": true,
+          "requestFeedback": true,
+          "applicability": {
+            "value": "",
+            "mode": "query"
+          }
+        }
+      },
+      "edges": [
+        {
+          "id": "167138cd3a794c0b8dbabccade51e946",
+          "edgeType": "Edge",
+          "source": "dff4fc8884134524b1da444913f9f5e0",
+          "target": "102bf1fddd8c459f9ab85739a441cdc9",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "f01400acff5d4519a44fcff8197dceb0",
+          "edgeType": "Edge",
+          "source": "102bf1fddd8c459f9ab85739a441cdc9",
+          "target": "4da4b2580eda4f29a76e4840ed66b197",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "ee9c6a02278c482c8f396a93e1f3d63e",
+          "edgeType": "Edge",
+          "source": "4da4b2580eda4f29a76e4840ed66b197",
+          "target": "0dcf95c35c4f4132a64d46fc66dce78e",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "e3c6a6a525644c9a847c35fe321e1da7",
+          "edgeType": "Edge",
+          "source": "0dcf95c35c4f4132a64d46fc66dce78e",
+          "target": "490d20b8e22b4c2ab69d18946c1e615a",
+          "sourcePort": "",
+          "targetPort": ""
+        },
+        {
+          "id": "6bed8fa756d04f9c8420a0a1dc3dd117",
+          "edgeType": "Edge",
+          "source": "490d20b8e22b4c2ab69d18946c1e615a",
+          "target": "ed4169cddec04984add31c9dd30dc25a",
+          "sourcePort": "",
+          "targetPort": ""
+        }
+      ]
+    }
+  },
+  "variables": {
+    "current-user": {
+      "category": "vaInputs",
+      "id": "current-user",
+      "label": "User",
+      "name": "user",
+      "table": "sys_user",
+      "varType": "reference"
+    },
+    "dc98af78611d4939961993562b1d18b6": {
+      "id": "dc98af78611d4939961993562b1d18b6",
+      "name": "ai_data_collector_102bf1fddd8c459f9ab85739a441cdc9_output",
+      "label": "Ai_data_collector_102bf1fddd8c459f9ab85739a441cdc9_output",
+      "isReferenceable": false,
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      }
+    },
+    "48556fad4aa54f57a7b2fd6c49ca6d8d": {
+      "id": "48556fad4aa54f57a7b2fd6c49ca6d8d",
+      "varType": "reference",
+      "category": "vaInputs",
+      "label": "Choose Claim",
+      "name": "choose_claim",
+      "choices": [
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "mode": "glide_record",
+      "table": "x_snc_insurance_0_claim",
+      "aiInput": true,
+      "inputId": 0,
+      "nodeId": "102bf1fddd8c459f9ab85739a441cdc9",
+      "isHidden": false,
+      "description": "Select the insurance claim you want to check."
+    },
+    "60ffd5364e794a9dbfb059dc15a0bc4d": {
+      "id": "60ffd5364e794a9dbfb059dc15a0bc4d",
+      "name": "ai_data_collector_4da4b2580eda4f29a76e4840ed66b197_output",
+      "label": "Ai_data_collector_4da4b2580eda4f29a76e4840ed66b197_output",
+      "isReferenceable": false,
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      }
+    },
+    "a6fdc82d788e4927b0fea73de6f03746": {
+      "id": "a6fdc82d788e4927b0fea73de6f03746",
+      "varType": "string",
+      "category": "vaInputs",
+      "label": "Ask Question",
+      "name": "ask_question",
+      "choices": [
+        {
+          "label": "",
+          "value": ""
+        },
+        {
+          "label": "",
+          "value": ""
+        }
+      ],
+      "mode": "",
+      "table": "",
+      "aiInput": true,
+      "inputId": 0,
+      "nodeId": "4da4b2580eda4f29a76e4840ed66b197",
+      "isHidden": false,
+      "description": "what would you like to know about this claim"
+    },
+    "4c87481102484c6cab623de45ec79f63": {
+      "id": "4c87481102484c6cab623de45ec79f63",
+      "name": "action_status",
+      "label": "Action Status",
+      "defaultValue": "Action Status",
+      "varType": "object",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "description": "",
+      "is_list_data_entry": false,
+      "dependent_on_field": "",
+      "variable": "",
+      "variableName": "",
+      "nodeId": "0dcf95c35c4f4132a64d46fc66dce78e",
+      "isHidden": false
+    },
+    "204b2059585e4ae1ae126d7a5a6e4708": {
+      "id": "204b2059585e4ae1ae126d7a5a6e4708",
+      "name": "answer",
+      "label": "Answer",
+      "defaultValue": "answer",
+      "varType": "string",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "description": "",
+      "is_list_data_entry": false,
+      "dependent_on_field": "",
+      "variable": "Answer",
+      "variableName": "answer",
+      "nodeId": "0dcf95c35c4f4132a64d46fc66dce78e",
+      "isHidden": false
+    },
+    "a56de996514f48739d0f843ca1a174b3": {
+      "id": "a56de996514f48739d0f843ca1a174b3",
+      "name": "don_t_treat_as_error",
+      "label": "Don't Treat As Error",
+      "defaultValue": "Don't Treat as Error",
+      "varType": "boolean",
+      "category": "vaInputs",
+      "metadata": {
+        "libraryMappingType": "output"
+      },
+      "description": "",
+      "is_list_data_entry": false,
+      "dependent_on_field": "",
+      "variable": "Don't Treat As Error",
+      "variableName": "don_t_treat_as_error",
+      "nodeId": "0dcf95c35c4f4132a64d46fc66dce78e",
+      "isHidden": false
+    }
+  }
+}</graph>
+        <key_phrases/>
+        <library>false</library>
+        <live_agent>false</live_agent>
+        <model_type>llm</model_type>
+        <modify_confirmation_enabled>false</modify_confirmation_enabled>
+        <name>insurance_claim_assistant</name>
+        <nlu_intent/>
+        <nlu_intent_label/>
+        <nlu_model/>
+        <nlu_model_label/>
+        <nlu_provider/>
+        <palette_label/>
+        <roles/>
+        <root_topic_id/>
+        <secure_custom_input_control>false</secure_custom_input_control>
+        <source_topic_id/>
+        <sys_class_name>sys_cb_topic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-10-01 11:08:04</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>f3a1182f606b03107f443038648699d9</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>insurance_claim_assistant</sys_name>
+        <sys_package display_value="Insurance Claim Processing Hub" source="x_snc_insurance_0">91b12962905303107f44f983cda03e82</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Insurance Claim Processing Hub">91b12962905303107f44f983cda03e82</sys_scope>
+        <sys_update_name>sys_cb_topic_f3a1182f606b03107f443038648699d9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-10-01 20:18:33</sys_updated_on>
+        <title>Insurance Claim Assistant</title>
+        <triggerable_by_notification>false</triggerable_by_notification>
+        <type>STANDARD</type>
+    </sys_cb_topic>
+    <sys_translated_text action="delete_multiple" query="documentkey=f3a1182f606b03107f443038648699d9"/>
+</record_update>
